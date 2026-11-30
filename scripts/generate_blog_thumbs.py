@@ -1,14 +1,21 @@
 #!/usr/bin/env python3
-"""Genera las portadas 1100x600 del blog (barra roja, título, logo Trivium Pro y foto de producto).
+"""Genera las portadas 1100x600 del blog (diseño aprobado el 30/11/2026).
 
-Escribe en assets/img/blog/<slug>.webp. Las 4 notas de Oct-2026 y la de ALI se hicieron igual;
-este script las unifica a todas. Requiere Chrome (headless) y Pillow.
+- Nota con foto propia (está en FOTOS): la foto a sangre completa, degradado abajo, título blanco, raya roja y logo.
+- Nota sin foto: plantilla "lámina" clara con la imagen del equipo.
+El diseño negro con barra roja anterior quedó reemplazado: no volver a usarlo.
+
+Escribe en assets/img/blog/<slug>.webp. Después correr scripts/generate_thumbs.py (miniaturas de assets/img/blog/t/).
+Requiere Chrome (headless) y Pillow.
 Uso: python3 scripts/generate_blog_thumbs.py [slug-prefijo ...]
 """
-import html, os, subprocess, sys, tempfile
+import html, json, os, sys, tempfile
+from pathlib import Path
 from PIL import Image, ImageChops
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from captura import Chrome
 P = "assets/img/productos/"
 
 # slug-prefijo: (kicker, título, subtítulo, [imágenes de producto])
@@ -129,6 +136,31 @@ SPEC = {
  "como-cotizar-una-instalacion-de-equipos-que-h": ('GUÍA PARA TALLERES · INSTALACIÓN', 'Cómo cotizar una instalación', 'Qué preparar antes de que lleguen los equipos', ['elevador-dos-columnas-4-toneladas-trivium-pro-monofasico']),
 }
 
+FOTOS = {  # slug-prefijo: (foto de scripts/portadas_fotos/, encuadre)
+ "alineacion-de-camiones-con-eje-desplazado": ("josam-cabezal", "50% 52%"),
+ "instalamos-una-josam-cv-aligner": ("josam-mendoza", "50% 30%"),
+ "formacion-tecnica-en-alineadora": ("capacitacion-pons", "50% 30%"),
+ "equipamiento-completo-para-repuestera": ("repuestera", "55% 30%"),
+ "capacitacion-y-puesta-en-marcha": ("capacitacion-rodavial", "50% 30%"),
+ "servicios-integrales": ("puesta-en-marcha", "45% 20%"),
+ "instalamos-tres-elevadores": ("punto-flash", "50% 30%"),
+ "la-importancia-del-mantenimiento-preventivo": ("lions-group", "45% 30%"),
+ "alineacion-de-colectivos": ("colectivos", "55% 40%"),
+ "ventajas-de-la-alineacion-de-camiones": ("josam-rueda", "55% 40%"),
+ "que-tipo-de-elevador-elegir": ("elevador-pickup", "50% 30%"),
+ "como-manejar-un-taller": ("elevador-rotary", "40% 30%"),
+ "cuanto-espacio-dejar": ("bahia-alineacion", "65% 50%"),
+ "especificaciones-del-piso": ("piso-elevador", "50% 40%"),
+ "como-se-alinea-un-vehiculo": ("target-3d", "50% 40%"),
+ "geometria-de-ruedas": ("geometria", "55% 35%"),
+ "como-funcionan-las-desarmadoras": ("runflat", "50% 15%"),
+ "las-maquinas-del-taller": ("arguello-alineacion", "50% 20%"),
+ "neumaticos-trivium-la-gomeria": ("arguello-fachada", "50% 30%"),
+ "la-importancia-de-ofrecer": ("rotacion", "50% 25%"),
+ "entendiendo-la-configuracion": ("camion-6x2", "50% 30%"),
+ "como-elegir-el-elevador": ("tecnico-alineacion", "50% 25%"),
+}
+
 def trim(path, out):
     im = Image.open(path).convert("RGB")
     diff = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 14 else 0)
@@ -139,50 +171,86 @@ def trim(path, out):
         im = im.crop(bb)
     im.save(out)
 
-def page(kicker, title, sub, imgs):
-    n = len(title)
-    fs = 60 if n <= 24 else 52 if n <= 38 else 44
-    two = len(imgs) > 1
+BASE = """<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}body{width:1100px;height:600px;position:relative;overflow:hidden;font-family:Archivo,sans-serif}
+h1{font-weight:800;letter-spacing:-.015em}</style>"""
+LOGO = Path(ROOT, "assets/img/logo-trivium.svg").as_uri()
+
+# Achica el título hasta que ninguna palabra se salga de la columna y el bloque no pise el rótulo.
+AJUSTE = """(()=>{const h=document.querySelector('h1'),t=document.querySelector('.txt');let f=parseFloat(getComputedStyle(h).fontSize);
+const mal=()=>h.scrollWidth>h.clientWidth+1||t.getBoundingClientRect().bottom>+t.dataset.fin||t.getBoundingClientRect().top<30;
+while(mal()&&f>30)h.style.fontSize=(--f)+'px';return !mal()})()"""
+
+
+def con_foto(kicker, titulo, foto, pos):
+    fs = 54 if len(titulo) <= 34 else 46
+    return BASE + f"""<style>body{{color:#fff;background:#12171b}}
+.f{{position:absolute;inset:0;width:1100px;height:600px;object-fit:cover;object-position:{pos}}}
+.v{{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,13,16,.95) 0,rgba(10,13,16,.82) 24%,rgba(10,13,16,.34) 46%,rgba(10,13,16,0) 66%)}}
+.txt{{position:absolute;left:48px;bottom:40px;width:820px}}
+.k{{display:flex;align-items:center;gap:14px;font-size:21px;font-weight:700;font-stretch:76%;letter-spacing:.09em;text-transform:uppercase;margin-bottom:14px}}.k i{{width:54px;height:6px;background:#ff1e00}}
+h1{{font-size:{fs}px;font-stretch:112%;line-height:1.06;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
+.logo{{position:absolute;right:36px;bottom:38px;height:54px}}</style>
+<img class="f" src="{foto}"><div class="v"></div>
+<div class="txt" data-fin="580"><div class="k"><i></i>{kicker}</div><h1>{titulo}</h1></div><img class="logo" src="{LOGO}">"""
+
+
+def lamina(kicker, titulo, sub, imgs):
+    fs = 60 if len(titulo) <= 28 else 54 if len(titulo) <= 38 else 47
     ims = "".join(f'<img src="{i}">' for i in imgs)
-    return f"""<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap" rel="stylesheet">
-<style>*{{margin:0;padding:0;box-sizing:border-box}}body{{width:1100px;height:600px;position:relative;overflow:hidden;font-family:Archivo,Arial,sans-serif;background:#fff}}
-.r{{position:absolute;inset:0;background:#f1f1f3}}
-.slash{{position:absolute;left:0;top:0;width:690px;height:600px;background:#ff2a00;clip-path:polygon(0 0,100% 0,84% 100%,0 100%)}}
-.l{{position:absolute;left:0;top:0;width:672px;height:600px;background:#000;clip-path:polygon(0 0,100% 0,84% 100%,0 100%)}}
-.k{{position:absolute;left:60px;top:54px;background:#ff2a00;color:#fff;font-weight:800;font-size:15px;letter-spacing:.16em;padding:9px 16px 8px;border-radius:3px}}
-.t{{position:absolute;left:60px;top:112px;width:520px;max-height:330px;font-size:{fs}px;line-height:1.06;font-weight:800;letter-spacing:-.02em;color:#fff}}
-.s{{margin-top:24px;width:520px;letter-spacing:0;font-size:35px;font-weight:500;color:#fff;line-height:1.22;border-left:5px solid #ff2a00;padding-left:16px}}
-.logo{{position:absolute;left:60px;top:498px;width:120px;height:57px;border-radius:3px}}
-.p{{position:absolute;left:640px;top:20px;width:445px;height:540px;display:flex;align-items:center;justify-content:center;gap:6px}}
-.p img{{max-width:{'50%' if two else '100%'};max-height:{'74%' if two else '100%'};object-fit:contain;mix-blend-mode:multiply}}</style></head><body>
-<div class="r"></div><div class="p">{ims}</div>
-<div class="slash"></div><div class="l"></div><div class="k">{html.escape(kicker)}</div>
-<div class="t">{html.escape(title)}<div class="s">{html.escape(sub)}</div></div>
-<img class="logo" src="logo.svg"></body></html>"""
+    return BASE + f"""<style>body{{background:#fff;color:#12171b}}
+.fotos{{position:absolute;display:flex;align-items:center;justify-content:center;gap:14px;left:634px;top:56px;width:420px;height:488px}}
+.fotos img{{object-fit:contain;mix-blend-mode:multiply;min-width:0;flex:1;height:100%;width:100%}}
+h1{{font-size:{fs}px;font-stretch:118%;line-height:1.04}}
+.marco{{position:absolute;inset:22px;border:2px solid #12171b}}
+.col{{position:absolute;left:22px;top:22px;width:586px;height:556px;border-right:2px solid #12171b}}
+.txt{{position:absolute;left:36px;top:40px;width:522px}}
+.cota{{height:28px;margin:26px 0 14px;width:522px;position:relative}}
+.cota i{{position:absolute;left:0;right:0;top:13px;height:3px;background:#ff1e00}}
+.cota:before,.cota:after{{content:'';position:absolute;top:0;width:3px;height:28px;background:#ff1e00}}.cota:before{{left:0}}.cota:after{{right:0}}
+.sub{{font-size:31px;line-height:1.25;color:#434d55;font-weight:500}}
+.rot{{position:absolute;left:0;bottom:0;width:100%;height:86px;border-top:2px solid #12171b;display:flex}}
+.rot>div{{display:flex;align-items:center;padding:0 28px}}
+.rot .l{{border-right:2px solid #12171b}}.rot img{{height:44px}}.cat{{font-size:25px;line-height:1.1;font-stretch:76%;font-weight:700;letter-spacing:.05em;text-transform:uppercase}}</style>
+<div class="fotos">{ims}</div><div class="marco"></div>
+<div class="col"><div class="txt" data-fin="472"><h1>{titulo}</h1><div class="cota"><i></i></div><p class="sub">{sub}</p></div>
+<div class="rot"><div class="l"><img src="{LOGO}"></div><div><span class="cat">{kicker}</span></div></div></div>"""
+
 
 def main():
     only = sys.argv[1:]
-    import json
     posts = json.load(open(os.path.join(ROOT, "data/blog.json"), encoding="utf-8"))
     tmp = tempfile.mkdtemp()
-    os.symlink(os.path.join(ROOT, "assets/img/logo-trivium.svg"), os.path.join(tmp, "logo.svg"))
-    for p in posts:
-        key = max((k for k in SPEC if p["slug"].startswith(k)), key=len, default=None)
-        if not key or (only and not any(p["slug"].startswith(o) for o in only)):
-            continue
-        kicker, title, sub, imgs = SPEC[key]
-        srcs = []
-        for j, name in enumerate(imgs):
-            src = os.path.join(ROOT, name[1:] if name.startswith("@") else P + name + ".webp")
-            dst = os.path.join(tmp, f"{p['id']}_{j}.png")
-            trim(src, dst); srcs.append(os.path.basename(dst))
-        h = os.path.join(tmp, f"{p['id']}.html"); png = os.path.join(tmp, f"{p['id']}.png")
-        open(h, "w", encoding="utf-8").write(page(kicker, title, sub, srcs))
-        subprocess.run(["google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-                        "--window-size=1100,600", "--virtual-time-budget=5000", f"--screenshot={png}", h],
-                       check=True, capture_output=True)
-        Image.open(png).convert("RGB").save(os.path.join(ROOT, p["image"]), "WEBP", quality=85)
-        print("✔", p["slug"])
+    sin_spec = []
+    with Chrome() as chrome:
+        for p in posts:
+            if only and not any(p["slug"].startswith(o) for o in only):
+                continue
+            key = max((k for k in SPEC if p["slug"].startswith(k)), key=len, default=None)
+            if not key:
+                sin_spec.append(p["slug"])
+                continue
+            kicker, title, sub, imgs = SPEC[key]
+            kicker, title, sub = (html.escape(x) for x in (kicker, title, sub))
+            title = title.replace("PL-4.0-2A", '<span style="white-space:nowrap">PL-4.0-2A</span>')   # modelo: no partirlo
+            foto = next((v for k, v in FOTOS.items() if p["slug"].startswith(k)), None)
+            if foto:
+                pagina = con_foto(kicker, title, Path(ROOT, "scripts/portadas_fotos", foto[0] + ".webp").as_uri(), foto[1])
+            else:
+                srcs = []
+                for j, name in enumerate(imgs):
+                    src = os.path.join(ROOT, name[1:] if name.startswith("@") else P + name + ".webp")
+                    dst = os.path.join(tmp, f"{p['id']}_{j}.png")
+                    trim(src, dst); srcs.append(Path(dst).as_uri())
+                pagina = lamina(kicker, title, sub, srcs)
+            h = Path(tmp, f"{p['id']}.html"); png = os.path.join(tmp, f"{p['id']}.png")
+            h.write_text(pagina, encoding="utf-8")
+            chrome.capturar(h.as_uri(), png, ajuste=AJUSTE)
+            Image.open(png).convert("RGB").save(os.path.join(ROOT, p["image"]), "WEBP", quality=85)
+            print("✔", "foto  " if foto else "lámina", p["slug"])
+    if sin_spec:
+        sys.exit("Sin portada (agregar a SPEC): " + ", ".join(sin_spec))
+
 
 if __name__ == "__main__":
     main()
