@@ -55,12 +55,25 @@
   var tema = new URLSearchParams(location.search).get('tema') || '';
   var plano = function (s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var tarjetas = Array.prototype.map.call(grilla.children, function (el) { return { el: el, texto: plano(el.textContent) }; });
+  // Se muestran de a 12 notas con "Ver más"; con búsqueda o tema elegido, todas las que coinciden.
+  // Las demás siguen en el HTML (para buscadores), solo ocultas (aprobado 2026-12-11).
+  var PASO = 12, limite = PASO;
+  var mas = document.createElement('div'); mas.className = 'blog-mas';
+  mas.innerHTML = '<button type="button" class="btn btn--ghost"></button><p></p>';
+  grilla.parentNode.insertBefore(mas, grilla.nextSibling);
+  mas.querySelector('button').addEventListener('click', function () { limite += PASO; filtrar(); });
   function filtrar() {
-    var terminos = plano(buscar ? buscar.value : '').split(/\s+/).filter(Boolean), n = 0;
+    var terminos = plano(buscar ? buscar.value : '').split(/\s+/).filter(Boolean), n = 0, visibles = 0;
+    var todo = !!tema || terminos.length > 0;
     tarjetas.forEach(function (t) {
       var ver = (!tema || t.el.dataset.sec === tema) && terminos.every(function (x) { return t.texto.indexOf(x) !== -1; });
-      t.el.hidden = !ver; if (ver) n++;
+      if (ver) n++;
+      var mostrar = ver && (todo || n <= limite);
+      t.el.hidden = !mostrar; if (mostrar) visibles++;
     });
+    mas.hidden = todo || visibles >= n;
+    mas.querySelector('button').textContent = 'Ver más notas (' + (n - visibles) + ')';
+    mas.querySelector('p').textContent = 'Mostrando ' + visibles + ' de ' + n;
     chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.tema === tema)); });
     if (sin) sin.hidden = n > 0;
   }

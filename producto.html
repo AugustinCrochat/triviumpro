@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261126a">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261211a">
 <link rel="stylesheet" href="assets/css/guia.css?v=20261126a">
 <link rel="stylesheet" href="assets/css/tienda.css?v=20261126a">
 </head>
@@ -44,7 +44,7 @@
 <section class="cat-blog-links" id="pd-guide"></section>
 
 <div id="site-footer"></div>
-<script src="assets/js/site.js?v=20261126a"></script>
+<script src="assets/js/site.js?v=20261211a"></script>
 <script src="assets/js/zoom.js?v=20261126a"></script>
 <script src="assets/js/tienda.js?v=20261126a"></script>
 <script>
@@ -213,7 +213,28 @@ try {
   ensureCardPrices().then(() => {
     const el = document.getElementById('pd-price');
     if (el) el.innerHTML = cardPriceHtml(p.sku, true);
-  }).catch(() => {});
+    barraFicha();
+  }).catch(() => barraFicha());
+
+  // Celular: barra fija abajo con el precio (o "Consultar precio") y WhatsApp (aprobado 2026-12-11)
+  function barraFicha() {
+    if (document.querySelector('.pd-barra')) return;
+    const tag = document.querySelector('#pd-price .price-tag');
+    const monto = tag && tag.childNodes[0] ? tag.childNodes[0].textContent.trim() : '';
+    const nota = tag && tag.querySelector('span') ? tag.querySelector('span').textContent.split('·')[0].trim() : '';
+    const d = document.createElement('div');
+    d.className = 'pd-barra';
+    const txt = document.createElement('div');
+    txt.className = 'pd-barra__precio';
+    txt.innerHTML = monto && /\d/.test(monto) ? '<b></b><span></span>' : '<b>Consultar precio</b><span>Respondemos por WhatsApp</span>';
+    if (monto && /\d/.test(monto)) { txt.querySelector('b').textContent = monto; txt.querySelector('span').textContent = nota; }
+    const a = document.createElement('a');
+    a.href = waLink(msg); a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Consultar';
+    d.append(txt, a);
+    document.body.appendChild(d);
+    document.body.classList.add('con-pd-barra');
+  }
 
   // related
   const related = CATALOG.products

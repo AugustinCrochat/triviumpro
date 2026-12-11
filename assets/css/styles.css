@@ -1535,3 +1535,37 @@ a.origin-badge--plain:focus-visible { outline: 2px solid var(--accent); outline-
 .cat-elegir td.precio { font-weight: 700; color: var(--text); }
 .cat-elegir .nota-precios { font-size: .86rem; color: var(--text-mute, #777); margin: 0; }
 .cat-elegir th:last-child { white-space: nowrap; }
+
+/* ---------- Celular: cabecera, WhatsApp único, barra de la ficha, toque (aprobado 2026-12-11) ---------- */
+/* 8: al bajar se oculta la franja de marcas (la cabecera queda en 56 px) */
+@media (max-width: 980px) {
+  #site-header:has(.header.scrolled) .brand-bar { display: none; }
+  /* 10: un solo WhatsApp: el de la cabecera, siempre visible */
+  .wa-float { display: none !important; }
+}
+/* 9: barra fija con precio y WhatsApp en la ficha de producto */
+.pd-barra { display: none; }
+@media (max-width: 980px) {
+  .pd-barra {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+    background: #fff; border-top: 1px solid var(--line);
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 16px rgba(0,0,0,.06);
+  }
+  .pd-barra__precio { flex: 1; min-width: 0; line-height: 1.15; }
+  .pd-barra__precio b { display: block; font-size: 1.05rem; font-weight: 800; color: var(--text); }
+  .pd-barra__precio span { font-size: .72rem; color: var(--text-dim); }
+  .pd-barra a {
+    display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 18px;
+    border-radius: 999px; background: #25D366; color: #fff; font-weight: 700; font-size: .92rem; white-space: nowrap;
+  }
+  .pd-barra a svg { width: 20px; height: 20px; fill: currentColor; }
+  body.con-pd-barra { padding-bottom: 76px; }
+}
+/* 11: zonas de toque de 44 px en las migas de pan */
+.breadcrumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+/* 12: blog con 12 notas y "Ver más" */
+.blog-mas { text-align: center; margin: 28px 0 8px; }
+.blog-mas .btn { min-width: 240px; justify-content: center; }
+.blog-mas p { margin-top: 10px; font-size: .85rem; color: var(--text-dim); }

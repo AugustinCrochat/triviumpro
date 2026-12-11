@@ -25,8 +25,8 @@ from generate_og_tags import (
     post_guide_html, replace_empty_el, strip_html, titulo_seo,
 )
 
-CSS_V = '20261126c'
-JS_V = '20261126a'
+CSS_V = '20261211a'
+JS_V = '20261211a'
 WHATSAPP = '5491127015294'
 MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
          'septiembre', 'octubre', 'noviembre', 'diciembre')

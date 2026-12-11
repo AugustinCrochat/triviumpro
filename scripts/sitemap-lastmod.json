@@ -17,59 +17,59 @@
 },
 "/categoria/accesorios-balanceo/": {
 "date": "2026-12-11",
-"hash": "798329e46247eafa889ffb24b2830f8d399aff7f"
+"hash": "ac8760716cd09c2122134ad2498404c943b314b0"
 },
 "/categoria/aire-comprimido/": {
 "date": "2026-12-11",
-"hash": "6a77d84fc79c73b32e66c73dae95db0a2430e28c"
+"hash": "a4a0c110a0056ab10aeacfe45400057b90465ca9"
 },
 "/categoria/alineadoras/": {
 "date": "2026-12-11",
-"hash": "1091805d305be68fb7325523b7973620fc322d39"
+"hash": "923cf510919b8095f6a2920799d6cd646d6b2180"
 },
 "/categoria/balanceadoras/": {
 "date": "2026-12-11",
-"hash": "2db7af59dd02df39b3579feffd61b16ea3b263b2"
+"hash": "087fc4d56caabae2c2f72212fe609fd2339de12e"
 },
 "/categoria/desarmadoras/": {
 "date": "2026-12-11",
-"hash": "e89506ce7d624685c55b3e84d86f237768348bbd"
+"hash": "c235636e4a2cbe6ded93cbf4d4a40566a917934a"
 },
 "/categoria/elevadores-2-columnas/": {
 "date": "2026-12-11",
-"hash": "ee8e802274ac2372cf8137717ac06926f46f621d"
+"hash": "8f55fe4030781e9414de1a1cda8d9e49578c8665"
 },
 "/categoria/elevadores-4-columnas/": {
 "date": "2026-12-11",
-"hash": "313be5d6163b90fcb4b15459d8710e46603d6de2"
+"hash": "7d2ac5d4672a8f1bdc280eac88244dd447b94576"
 },
 "/categoria/elevadores-motos/": {
 "date": "2026-12-11",
-"hash": "02fdcc604a6bcbc05dcba17b9c21aba7e7639da8"
+"hash": "c9e97defba25ae010f93ad03b4c59b19febf6ac0"
 },
 "/categoria/elevadores-pesados/": {
 "date": "2026-12-11",
-"hash": "e2c7b84bd9d50a91ec346addc0147b139513ca81"
+"hash": "82aa414257e10bc74c48750b57d4aabcb399ecfd"
 },
 "/categoria/elevadores-tijera/": {
 "date": "2026-12-11",
-"hash": "321410e189564f4968e8035053c175728b2d28bc"
+"hash": "7c4f2b4718f9fcccf91cbc12ecbece40de3e4200"
 },
 "/categoria/elevadores/": {
 "date": "2026-12-11",
-"hash": "1fd73b291e5057e8f354ea1fe56156d4154b3c7e"
+"hash": "966c9af2bf6c0398dfc8af53a2dcbed1c301ab2e"
 },
 "/categoria/equipamiento-taller/": {
 "date": "2026-12-11",
-"hash": "00d8bf163ab1cf52fda36a91f9ee57aead817061"
+"hash": "dda011d235ffa1956c5787865ec16862f9cbf7be"
 },
 "/categoria/herramientas-neumaticas/": {
 "date": "2026-12-11",
-"hash": "82fda5b4173919a7b3767686e76ffbad40e235a3"
+"hash": "fdec4da0c229921b29effd6b732e1c4ea2dee474"
 },
 "/categoria/muebles-taller/": {
 "date": "2026-12-11",
-"hash": "246b89f3bda4fa24e6a1e5d6efd8bc7b8e9a590e"
+"hash": "463fd82d3d4064b42ad37d985dd6513456801fca"
 },
 "/contacto/": {
 "date": "2026-11-26",
@@ -312,8 +312,8 @@
 "hash": "150b474aacfb223ee553525c19137627136ad504"
 },
 "/producto/caja-porta-herramientas-sobre-mesa/": {
-"date": "2026-12-10",
-"hash": "b97ee3b44724b628a56496af8b14a1fa9dfa8686"
+"date": "2026-12-11",
+"hash": "af76d8ccf783bc94c77b15fa18abeb4e475c16c6"
 },
 "/producto/calibre-haweka-para-medir-la-distancia-entre-bulones-de-ruedas/": {
 "date": "2026-12-10",
@@ -324,20 +324,20 @@
 "hash": "87e9d9b9cd94635438f9f7ce6ca3f875b49441a0"
 },
 "/producto/carro-de-dos-cajones-para-taller/": {
-"date": "2026-12-10",
-"hash": "02190b2bbe73bca1c407ac59095e92bb59aaf3a3"
+"date": "2026-12-11",
+"hash": "745a9078fa7f0668430461be47f5e5ca3e45b394"
 },
 "/producto/carro-de-tres-bandejas-para-taller/": {
-"date": "2026-12-10",
-"hash": "139ee7f5a9bbba21789f2f23b0bfa2ed1e8923bc"
+"date": "2026-12-11",
+"hash": "7f2ea6efe0928544cd1d557170098a3d267f62c8"
 },
 "/producto/carro-para-ruedas-de-camion/": {
-"date": "2026-12-10",
-"hash": "79f87bbf61ce57580f8922b5023c5d9553eb04ef"
+"date": "2026-12-11",
+"hash": "d0baa1a7377f6ff6f80ca578b17871402c819d49"
 },
 "/producto/carros-para-traslado-de-vehiculos/": {
-"date": "2026-12-10",
-"hash": "9bba1589eb13e3635ba06ef1190be9e4ea758d57"
+"date": "2026-12-11",
+"hash": "b4e45bab0a9e10682930ec869413ba5c1da62a55"
 },
 "/producto/conos-de-centrado-haweka/": {
 "date": "2026-12-10",
@@ -348,28 +348,28 @@
 "hash": "4f67e418e9af94a3427f9c8013dd296b74c3f188"
 },
 "/producto/criquet-baja-motor-1-5-ton/": {
-"date": "2026-12-10",
-"hash": "da4ac5cb5a18371a2cc6e444082b4e8b1501c4d5"
+"date": "2026-12-11",
+"hash": "cb70c7d8059ebf03e03a0936c90e33bf7a8bf51d"
 },
 "/producto/criquet-carro-3-ton-bajo-perfil/": {
-"date": "2026-12-10",
-"hash": "c3bef5503118b9e6179e0dfb9b0fedb3dde1c659"
+"date": "2026-12-11",
+"hash": "c323ac121920a793b22976d03682a10317309332"
 },
 "/producto/criquet-carro-3-ton/": {
-"date": "2026-12-10",
-"hash": "3c2b4531a0ab465840a8c0272a35f8559b02dabb"
+"date": "2026-12-11",
+"hash": "8a3963e78de8ed49cbbca28e6acc7a0b389614ae"
 },
 "/producto/criquet-carro-para-camion-15-ton/": {
-"date": "2026-12-10",
-"hash": "2a19d462ab47d757273385229da261f788f290ca"
+"date": "2026-12-11",
+"hash": "78e86f43941365d19891ead82a8a6a9912e14828"
 },
 "/producto/criquet-carro-para-taller-4-ton/": {
-"date": "2026-12-10",
-"hash": "f2953d45a309ad5b28d1f0b0dd7c64a02abe0477"
+"date": "2026-12-11",
+"hash": "2ea32712b0f33edc212977e22a460524a61c5894"
 },
 "/producto/criquet-neumatico-profesional-40-20-10-ton/": {
-"date": "2026-12-10",
-"hash": "06a0ff6cc0eb42f5011a7c376bb40f3d0eb0184b"
+"date": "2026-12-11",
+"hash": "1ec119d7ff3d133922fa14c36092773ff1639cb2"
 },
 "/producto/desarmadora-de-neumaticos-automatica-hofmann-monty-quadriga-1-gp/": {
 "date": "2026-10-21",
@@ -568,8 +568,8 @@
 "hash": "c7e5650ce35affa3a8a5fc527889e72a82a9f68e"
 },
 "/producto/juego-extractor-de-masa-deslizante-2-5-kg/": {
-"date": "2026-12-10",
-"hash": "273cbcbe6add15c5bdd72459880327754125c0d0"
+"date": "2026-12-11",
+"hash": "48abb64521980e2acda2ab02e75c36449531a9f3"
 },
 "/producto/kit-de-9-conos-para-balanceadora-52-5-122-mm/": {
 "date": "2026-12-10",
@@ -580,68 +580,68 @@
 "hash": "c9ce33653a4e05dc1d7c85402850d381ba6d6ca1"
 },
 "/producto/levanta-motor-2-ton-hidraulica-manual/": {
-"date": "2026-12-10",
-"hash": "10582813b12229da7d0345a5b3907d0e2df5ee93"
+"date": "2026-12-11",
+"hash": "06662d3b7d350cc5fb0e41a501f86f02ae9905a0"
 },
 "/producto/lift-para-balanceadoras-u-l01/": {
 "date": "2026-12-11",
 "hash": "ba0359b086bc61ce30f931828de69aa3a25e0e18"
 },
 "/producto/llave-crique-neumatica-kuani-ki-1475-a/": {
-"date": "2026-12-10",
-"hash": "d759fe5b51384bfbf403fcd942b4325b23e7fff0"
+"date": "2026-12-11",
+"hash": "a3efc800926c529af2088c3f618c61809e0b1304"
 },
 "/producto/llave-crique-neumatica-kuani-ki-2223/": {
-"date": "2026-12-10",
-"hash": "e1dd1890e13a85911195d6c44f477984c5650aa1"
+"date": "2026-12-11",
+"hash": "93a15e12fce87e678adc983d97eb3c900bb819fb"
 },
 "/producto/llave-crique-neumatica-kuani-ki-2422/": {
-"date": "2026-12-10",
-"hash": "74a9cd967531b8b5467541806ddfd6e72ab85fdd"
+"date": "2026-12-11",
+"hash": "f5f77892f40dd999dc2091c40266eff3993a0136"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1478/": {
-"date": "2026-12-10",
-"hash": "f9b79890e6449236c5232487d5e66946fb804d5a"
+"date": "2026-12-11",
+"hash": "45fd83e5199d7811533f4ff46816b5dcf1b26b20"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1481-mt/": {
-"date": "2026-12-10",
-"hash": "88e1e6fcc2de334fb4afc55bb60263994acc5181"
+"date": "2026-12-11",
+"hash": "a4807035ba00d19953d59935eeecf6f68c9f2beb"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1481/": {
-"date": "2026-12-10",
-"hash": "92b65f05d6e83d1003106001701707e845a90ed2"
+"date": "2026-12-11",
+"hash": "82f43d6572cc5bc3a0c2b35d0b3561147d45e458"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1488/": {
-"date": "2026-12-10",
-"hash": "0067002a67c3e3d186a7fa7fd0f412afad190343"
+"date": "2026-12-11",
+"hash": "dec49c6bdd011d54bd0fef46f5ec5704ae9ebc10"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1838a/": {
-"date": "2026-12-10",
-"hash": "9b9ef78a7a3c2384d26d18380be588a08875351f"
+"date": "2026-12-11",
+"hash": "841a357d0a207f403d49c2d32031aef37cc38521"
 },
 "/producto/llave-de-impacto-neumatica-kuani-ki-1845-6/": {
-"date": "2026-12-10",
-"hash": "806ce178ce0faad12ce1dc9942057e380d79f2a6"
+"date": "2026-12-11",
+"hash": "18c771848c28a03da7ba49a7f56652c42e6ac264"
 },
 "/producto/mesa-hidraulica-360-kg-eleva-1-3-metros/": {
-"date": "2026-12-10",
-"hash": "3cb68cef25520b13d432a4b96449f22a04b377c6"
+"date": "2026-12-11",
+"hash": "df4601959f448193e5e0d3a70eaea8d3abaa2887"
 },
 "/producto/mueble-movil-porta-herramientas-de-seis-bandejas/": {
-"date": "2026-12-10",
-"hash": "08eac39d18309f43596c70b5972fa5761473375e"
+"date": "2026-12-11",
+"hash": "9e8245292bc5c9c82a82b7c7b37f28eacc57ff13"
 },
 "/producto/mueble-movil-porta-herramientas-de-seis-cajones-con-guarda-objetos/": {
-"date": "2026-12-10",
-"hash": "f34dde0e9257ccc4853890d24bbe2a34c8330416"
+"date": "2026-12-11",
+"hash": "c2992402cdbb51830f76783d2ef88b796d802897"
 },
 "/producto/mueble-movil-porta-herramientas-de-tres-bandejas/": {
-"date": "2026-12-10",
-"hash": "f5178c34f52f58a48c87059e5a02af3e0bea9340"
+"date": "2026-12-11",
+"hash": "18c92601d9f7d23b6790ea12e6076fa6b4c9c19b"
 },
 "/producto/nivelador-de-motor-500-kg/": {
-"date": "2026-12-10",
-"hash": "4c3dac23b4f5e90678f1758e1932245ed883c316"
+"date": "2026-12-11",
+"hash": "8a319ea323fc79ab469bd850405c1d84052bdc54"
 },
 "/producto/pinza-para-plomos-contrapesos-haweka/": {
 "date": "2026-12-10",
@@ -660,16 +660,16 @@
 "hash": "201faf6390a277a49d1d0b4ce22b12fc64554f0f"
 },
 "/producto/soporte-motor-500-kg/": {
-"date": "2026-12-10",
-"hash": "65c441948e8ebab136986457cd77779a18df2839"
+"date": "2026-12-11",
+"hash": "cf1b484bb4cdb7e7a3c22c9de3fc83f28bf98b27"
 },
 "/producto/soporte-para-accesorios-haweka/": {
 "date": "2026-12-10",
 "hash": "36e5a83a9fb6dc79d1ae278d8c0d3ad30fe11f3c"
 },
 "/producto/soporte-para-motor-680-kg/": {
-"date": "2026-12-10",
-"hash": "cc22edfbf19781786ccf0f8302ed683b13752f2c"
+"date": "2026-12-11",
+"hash": "44b20d7e51fe42e8d6c37ce6a7109babdabc3f0d"
 },
 "/producto/torin-big-red-rolling-jack-2000-kg/": {
 "date": "2026-12-10",

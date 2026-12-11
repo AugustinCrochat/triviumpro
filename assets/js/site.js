@@ -175,10 +175,10 @@ window.addEventListener('scroll', () => {
   const header = document.getElementById('main-header');
   if (!header) return;
   // Dos límites separados a propósito: al achicarse, el header (sticky, ocupa lugar en
-  // la página) pierde 28 px y el navegador corre el scroll esa misma distancia. Con un
+  // la página) pierde 28 px (80 en el celular, sin la franja de marcas) y el navegador corre el scroll esa misma distancia. Con un
   // solo límite volvía a cruzarlo y quedaba vibrando. La distancia entre ambos tiene
   // que ser bastante mayor que lo que cambia de alto.
-  if (window.scrollY > 80) {
+  if (window.scrollY > 160) {
     header.classList.add('scrolled');
   } else if (window.scrollY < 10) {
     header.classList.remove('scrolled');
