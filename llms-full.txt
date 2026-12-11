@@ -133,7 +133,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Categoría: 2 Columnas
 - Origen de fabricación: Estados Unidos
 - Resumen: Para utilitarios y furgones, con brazos simétricos y 3486 mm de elevación
-- Especificaciones: Capacidad: 5500 kg; Altura de elevación: 3486 mm
+- Especificaciones: Capacidad: 5.500 kg; Altura de elevación: 3.486 mm
 - Características: Capacidad 5500 kg , ideal para vehículos comerciales ligeros y de gran distancia entre ejes.; Brazos simétricos y amplio espacio entre columnas (2802 mm) para máxima comodidad de trabajo.; Altura de elevación de 3486 mm , perfecto para furgones y utilitarios altos.
 - Ideal para: talleres mecánicos multimarca y de servicio general
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-elevador-dos-columnas-5500-kg-rotary-lift-spo55.pdf
@@ -202,7 +202,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Origen de fabricación: Estados Unidos
 - Certificación ALI: modelo certificado SM18EX (directorio de ALI, Automotive Lift Institute)
 - Resumen: Para autos, camiones y comerciales livianos, con rieles antideslizantes
-- Especificaciones: Capacidad: 8165 kg
+- Especificaciones: Capacidad: 8.165 kg
 - Características: Versatilidad total: Elevador de 4 columnas diseñado para coches, camiones y vehículos comerciales ligeros con una capacidad de 8165 kg (18,000 lbs).; Máxima seguridad: Superficie antideslizante, barra ajustable y sistema de liberación automática de seguros.; Diseño inteligente: Componentes bajo el carril para evitar obstrucciones y un manejo eficiente.; Certificación ALI: certificado por el Automotive Lift Institute, que audita el diseño estructural y de seguridad de elevadores vehiculares en Norteamérica.
 - Ideal para: alineación, estacionamiento y servicio de vehículos pesados
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-elevador-cuatro-columnas-8165-kg-rotary-lift-sm18.pdf
@@ -346,7 +346,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Precio de lista: $9.788.573 ARS con IVA (instalación no incluida)
 - Resumen: Ultradelgado, sin obra civil, con cilindros sincronizados y válvula antiexplosión
 - Descripción: Elevador tipo tijera de diseño compacto y ultrafino, ideal para talleres con espacio limitado. Ofrece una capacidad de 3 toneladas y no requiere obra civil para su instalación.
-- Especificaciones: Capacidad: 3000 kg; Altura de elevación: 1850 mm
+- Especificaciones: Capacidad: 3.000 kg; Altura de elevación: 1.850 mm
 - Características: Capacidad: 3 toneladas.; Altura de elevación máxima: 1850 mm.; Altura mínima: 105 mm.; Longitud de la plataforma: 2020 mm.; Fuente de alimentación: 220V IPH 50/60Hz, 2.2KW (1HP).; Desbloqueo neumático para mayor comodidad.
 - Ideal para: gomerías, lubricentros y talleres con poco espacio
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-elevador-tijera-3000-kg-pl-b30y.pdf
@@ -386,7 +386,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Categoría: Tijera
 - Origen de fabricación: Estados Unidos
 - Resumen: Empotrado, con control electrohidráulico y estructura abierta
-- Especificaciones: Capacidad: 3000 kg
+- Especificaciones: Capacidad: 3.000 kg
 - Características: Elevador de tijera Direct Lift DIG30 con capacidad de 3000 kg, ideal para talleres y garajes.; Diseño empotrado con control electrohidráulico avanzado, extensiones extraíbles y estructura abierta para mayor espacio de trabajo.; Panel de control intuitivo, seguridad garantizada con bloqueo mecánico y acabados duraderos en pintura en polvo.
 - Ideal para: gomerías, lubricentros y talleres con poco espacio
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-elevador-tijera-corto-3000-kg-dl-by-rotary-lift-dig30.pdf
@@ -818,7 +818,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Categoría: Herramientas Neumáticas
 - Origen de fabricación: Taiwán
 - Resumen: 1356 Nm de par máximo con 3 niveles de potencia y solo 2,3 kg
-- Especificaciones: Capacidad: 2.30 kg
+- Especificaciones: Capacidad: 2,3 kg
 - Características: 3 configuraciones de potencia.; El par máximo de 1356 Nm con 9.500 rpm en una pistola que pesa solo 2.30 kg; Excelente relación potencia-peso; Ergonómica, reduce la fatiga de la operación
 - Ideal para: talleres y gomerías con red de aire comprimido
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1488.pdf
@@ -849,7 +849,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Categoría: Herramientas Neumáticas
 - Origen de fabricación: Taiwán
 - Resumen: Crique neumática de 7000 rpm y solo 1,8 kg, ergonómica
-- Especificaciones: Capacidad: 1.80 kg
+- Especificaciones: Capacidad: 1,8 kg
 - Características: Con 7.000 rpm en una llave que pesa solo 1.80 kg; Excelente relación potencia-peso; Ergonómica, reduce la fatiga de la operación
 - Ideal para: talleres y gomerías con red de aire comprimido
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-1475-a.pdf
@@ -880,7 +880,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Categoría: Herramientas Neumáticas
 - Origen de fabricación: Taiwán
 - Resumen: 2712 Nm de par máximo con 3 posiciones de potencia y 8,1 kg
-- Especificaciones: Capacidad: 8.1 kg
+- Especificaciones: Capacidad: 8,1 kg
 - Características: Configuraciones de energía de 3 posiciones; Ofrece un impresionante par máximo de 2.712 Nm con un peso ultra ligero de 8.1 kg; Excelente relación potencia-peso; Elección premium en centros de servicio de neumáticos
 - Ideal para: talleres y gomerías con red de aire comprimido
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1838a.pdf
@@ -921,7 +921,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - SKU: P-2572
 - Categoría: Muebles de Taller
 - Resumen: Carro de acero galvanizado con dos cajones y bandeja superior deslizable
-- Especificaciones: Capacidad: 28.7 kg
+- Especificaciones: Capacidad: 28,7 kg
 - Características: Uso: Herramientas; Material: Acero galvanizado; Tipo de ruedas: Neumáticas; Cantidad de ruedas: 4 (dos giratorias c/freno); Peso: 28.7kg
 - Ideal para: ordenar herramientas y repuestos en el puesto de trabajo
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-carro-de-dos-cajones-con-bandeja-superior-deslizable.pdf
@@ -957,7 +957,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - SKU: 1010031B
 - Categoría: Muebles de Taller
 - Resumen: Mueble móvil de seis cajones con guarda objetos, soporta 200 kg
-- Especificaciones: Capacidad: 85.2 kg
+- Especificaciones: Capacidad: 85,2 kg
 - Características: Dimensiones: Con ruedas: 89 x 53 x 102,75 cm; Peso Neto: 85.2 Kg; Capacidad de carga de 200 kg; Sistema de cierre centralizado
 - Ideal para: ordenar herramientas y repuestos en el puesto de trabajo
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-seis-cajones-con-guarda-objetos.pdf
@@ -1095,7 +1095,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - SKU: 1010218
 - Categoría: Equipamiento de Taller
 - Resumen: Extractor de masa deslizante de 2,5 kg para trabajos de taller
-- Especificaciones: Capacidad: 10.5 kg
+- Especificaciones: Capacidad: 10,5 kg
 - Características: Peso: 10.5 kg; Tamaño del pack: 60 x 26 x 25 cm
 - Ideal para: talleres mecánicos y gomerías
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-juego-extractor-de-masa-deslizante-2-5-kg.pdf
@@ -1146,7 +1146,7 @@ Los precios, cuando figuran, son de lista en pesos argentinos con IVA, calculado
 - Marcado CE (conformidad con la normativa de la Unión Europea)
 - Precio de lista: $6.369.980 ARS con IVA (instalación no incluida)
 - Resumen: Sin instalación, altura de 1130 a 1800 mm, modelo neumático o eléctrico
-- Especificaciones: Altura de elevación: 1800 mm
+- Especificaciones: Altura de elevación: 1.800 mm
 - Características: Fácil de trasladar, no requiere instalación; Altura ajustable de 1130 a 1800 mm; Disponible en modelos neumáticos o eléctricos; Mesa de ángulo ajustable para adaptarse a la base de la batería; Permite el desplazamiento horizontal de la batería hasta 30 mm; Ensamblaje con componentes de alta calidad para un trabajo rápido y preciso
 - Ideal para: talleres mecánicos y gomerías
 - Ficha técnica (PDF): https://pro.trivium.ar/assets/pdf/ficha-tecnica-elevador-de-baterias-para-autos-electricos.pdf

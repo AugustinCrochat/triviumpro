@@ -20,6 +20,15 @@ from generate_pretty_urls import (
 from generate_pretty_urls import load_public_offers
 from guias_content import GUIAS, UPDATED
 
+MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
+         'septiembre', 'octubre', 'noviembre', 'diciembre')
+
+
+def fecha_larga(iso):
+    """'2026-10-23' -> '23 de octubre de 2026' (la fecha ISO queda en el atributo datetime)."""
+    a, m, d = iso[:10].split('-')
+    return f'{int(d)} de {MESES[int(m) - 1]} de {a}'
+
 ROOT2 = '../../'
 OG_IMAGE = f"{SITE_URL}/assets/img/og-trivium.png"
 
@@ -115,7 +124,7 @@ def main():
             body={
                 'crumbs': breadcrumb_html(crumbs, ROOT2),
                 'guia-title': esc(guia['h1']),
-                'guia-updated': f"Actualizado: {UPDATED}",
+                'guia-updated': f'Actualizado: <time datetime="{UPDATED}">{fecha_larga(UPDATED)}</time>',
                 'guia-body': body,
                 'guia-faq': faq_html("Preguntas frecuentes", guia['faqs']),
                 'guia-posts': blog_links_html("Notas relacionadas", guia['posts'], blog_by_slug, ROOT2),

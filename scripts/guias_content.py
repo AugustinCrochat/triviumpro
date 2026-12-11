@@ -424,7 +424,7 @@ GUIAS = [
 },
 {
  "slug": "equipos-de-taller-economicos",
- "title": "Equipos de taller económicos: elevadores, balanceadoras y desarmadoras",
+ "title": "Equipos de taller económicos: elevadores y balanceadoras",
  "h1": "Equipos de taller económicos: la línea Trivium Pro",
  "description": ("Equipos de taller económicos en Argentina: elevadores, balanceadoras y "
                  "desarmadoras Trivium Pro con precio, instalación a cotizar y servicio técnico. "
@@ -502,7 +502,7 @@ GUIAS = [
 # Guías por tipo de cliente (concesionarias, talleres, flotas, fábricas) y por gama.
 {
  "slug": "equipar-una-concesionaria",
- "title": "Equipar el taller de una concesionaria: elevadores, alineadoras y balanceadoras",
+ "title": "Equipar el taller de una concesionaria: equipos necesarios",
  "h1": "Equipamiento para el taller de una concesionaria",
  "description": ("Cómo equipar el taller de posventa de una concesionaria: elevadores Rotary Lift, "
                  "alineadora 3D Hofmann, balanceadoras Geodyna y desarmadoras Monty, con "
@@ -642,7 +642,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipar-un-taller-mecanico",
- "title": "Cómo equipar un taller mecánico: elevador, alineadora y herramientas",
+ "title": "Cómo equipar un taller mecánico: elevador y herramientas",
  "h1": "Equipar un taller mecánico: qué comprar y en qué orden",
  "description": ("Equipamiento para un taller mecánico: elevador de dos columnas o tijera, "
                  "alineadora, balanceadora, desarmadora, aire comprimido y herramientas. Orden "
@@ -707,7 +707,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipos-para-flotas-y-taller-propio",
- "title": "Equipos para taller propio de flotas: camiones, colectivos y utilitarios",
+ "title": "Taller propio de flotas: equipos para camiones y utilitarios",
  "h1": "Taller propio y flotas: elevadores, alineación y balanceo",
  "description": ("Equipamiento para el taller propio de una empresa con flota: elevadores de "
                  "cuatro columnas y pesados, alineadora de camiones Josam, balanceadoras y "
@@ -771,7 +771,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipos-para-fabricas-y-plantas-industriales",
- "title": "Equipamiento para fábricas y plantas: mantenimiento, aire comprimido y levante",
+ "title": "Equipamiento para fábricas: mantenimiento, aire y levante",
  "h1": "Fábricas y plantas industriales: equipamiento de mantenimiento",
  "description": ("Equipamiento para el taller de mantenimiento de una fábrica o planta: "
                  "elevadores de alta capacidad, red de aire comprimido de aluminio Prevost, "
@@ -834,7 +834,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "herramientas-y-maquinas-para-taller",
- "title": "Herramientas y máquinas para taller: criques, llaves neumáticas y más",
+ "title": "Herramientas y máquinas para taller: criques y llaves",
  "h1": "Herramientas y máquinas para taller: qué conviene tener",
  "description": ("Herramientas y máquinas para taller en general: criques, soportes de motor, "
                  "llaves de impacto neumáticas, infladores, muebles y accesorios de balanceo, "
@@ -896,7 +896,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "seguridad-y-certificacion-de-elevadores",
- "title": "Seguridad de elevadores de taller: certificación ALI, inspección y usados",
+ "title": "Seguridad de elevadores: certificación ALI e inspección",
  "h1": "Seguridad de elevadores: certificación ALI, inspección y qué evitar",
  "description": ("Cómo comprar y usar un elevador de taller con seguridad: qué es la certificación "
                  "ALI y cómo verificarla, qué preguntar al proveedor, inspección anual y por qué "
@@ -996,7 +996,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipar-un-taller-de-tren-delantero",
- "title": "Equipar un taller de tren delantero: alineadora, elevador y herramientas",
+ "title": "Equipar un taller de tren delantero: alineadora y elevador",
  "h1": "Taller de tren delantero y alineación: equipamiento necesario",
  "description": ("Qué necesita un taller de tren delantero y suspensión: alineadora 3D, elevador "
                  "apto para alinear (cuatro columnas o tijera largo), balanceadora y herramientas. "
@@ -1071,7 +1071,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipar-un-taller-de-chapa-y-pintura",
- "title": "Equipar un taller de chapa y pintura: elevadores, aire y alineación",
+ "title": "Equipar un taller de chapa y pintura: elevador, aire y más",
  "h1": "Taller de chapa y pintura: elevadores y equipamiento de apoyo",
  "description": ("Elevadores y equipamiento para un taller de chapa y pintura: tijera de baja "
                  "altura, empotrable o dos columnas, aire comprimido, carros de traslado y "
@@ -1143,7 +1143,7 @@ GUIAS = [
 # --------------------------------------------------------------------------
 {
  "slug": "equipar-un-taller-de-detailing",
- "title": "Equipar un taller de detailing: elevador tijera móvil y equipamiento",
+ "title": "Equipar un taller de detailing: elevador tijera y equipos",
  "h1": "Taller de detailing: qué equipamiento necesitás",
  "description": ("Equipamiento para un taller de detailing: elevador tijera móvil, aire comprimido, "
                  "inflador, muebles y herramientas. Qué comprar primero y cómo calcular el "

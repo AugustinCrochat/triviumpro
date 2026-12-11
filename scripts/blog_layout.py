@@ -317,6 +317,17 @@ def pagina_nota(post, posts, productos):
 '''
 
 
+def franja_inicio(posts, n=3):
+    """Las últimas notas en el inicio (#home-blog), en el HTML: así el inicio enlaza al blog sin JavaScript."""
+    ruta = BASE_DIR / 'index.html'
+    c = ruta.read_text(encoding='utf-8')
+    if 'id="home-blog"' not in c:
+        return
+    ultimas = sorted(posts, key=lambda p: p.get('date', ''), reverse=True)[:n]
+    c = replace_empty_el(c, 'home-blog', ''.join(tarjeta(p, '') for p in ultimas))
+    ruta.write_text(c, encoding='utf-8')
+
+
 def pagina_listado(posts):
     ruta = BASE_DIR / 'blog' / 'index.html'
     c = ruta.read_text(encoding='utf-8')
@@ -404,6 +415,7 @@ def build_all():
         ruta.parent.mkdir(parents=True, exist_ok=True)
         ruta.write_text(pagina_nota(p, posts, productos), encoding='utf-8')
     pagina_listado(posts)
+    franja_inicio(posts)
     feed(posts)
     texto_para_ia(posts)
     print(f'✔ {len(posts)} notas, listado del blog, feed.xml y llms-blog.txt')

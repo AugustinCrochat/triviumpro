@@ -436,6 +436,9 @@ function originSidebarHtml(activeId) {
 // Miniatura (scripts/generate_thumbs.py): carpeta t/ junto a la original; si no existe, se usa la original.
 function thumbSrc(path) { return path.replace(/^(assets\/img\/(?:productos|blog)\/)([^/]+)$/, '$1t/$2'); }
 
+// Capacidad/altura cargadas de verdad (el catálogo usa "—" o "" cuando no hay dato).
+function hayDato(v) { const t = String(v || '').trim(); return !!t && t !== '—' && t !== '-'; }
+
 function productCard(p, idx) {
   // Las primeras fotos son lo primero que se ve (LCP): sin lazy, la primera con prioridad alta.
   const eager = idx === 0 ? 'fetchpriority="high"' : (idx > 0 && idx < 4 ? '' : 'loading="lazy"');
@@ -445,22 +448,17 @@ function productCard(p, idx) {
     ? `<img src="${rootPath()}${thumbSrc(p.image)}" alt="${p.name}" width="480" height="480" ${eager} onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.src='${rootPath()}${p.image}';return}this.style.display='none';this.nextElementSibling.style.display='grid'">
        <span style="display:none">Imagen / ${p.sku}</span>`
     : `<span>Imagen / ${p.sku}</span>`;
-  let specHtml = '';
-  if (p.category.includes('elevador')) {
-    specHtml = `
-      <div class="spec">
-        <span>CAP <b>${p.capacity || '—'}</b></span>
-        <span>ALT <b>${p.lift_height || '—'}</b></span>
+  // Capacidad y altura solo si hay dato: un "—" en la tarjeta no le dice nada al comprador.
+  // El renglón vacío queda invisible (no se quita) para que las tarjetas de la grilla alineen.
+  const specItem = (lbl, v) => hayDato(v) ? `<span>${lbl} <b>${v}</b></span>` : `<span style="visibility:hidden">${lbl} <b>—</b></span>`;
+  const conSpec = p.category.includes('elevador') && (hayDato(p.capacity) || hayDato(p.lift_height));
+  const specHtml = `
+      <div class="spec"${conSpec ? '' : ' style="visibility: hidden"'}>
+        ${conSpec ? specItem('CAP', p.capacity) + specItem('ALT', p.lift_height) : '<span>— <b>—</b></span><span>— <b>—</b></span>'}
       </div>`;
-  } else {
-    specHtml = `
-      <div class="spec" style="visibility: hidden">
-        <span>— <b>—</b></span>
-        <span>— <b>—</b></span>
-      </div>`;
-  }
 
-  const brandTag = `<span class="brand-tag">${brand.name}</span>`;
+  // Sin marca cargada: renglón invisible en lugar de un "—" (mantiene la altura de la tarjeta).
+  const brandTag = brand.slug ? `<span class="brand-tag">${brand.name}</span>` : `<span class="brand-tag" style="visibility:hidden" aria-hidden="true">·</span>`;
   // Logo de marca sobre la foto, cuando la marca tiene uno (BRAND_LOGOS). Las
   // que no tienen (Haweka, Josam, Prevost...) se quedan con el brandTag de
   // texto de abajo, que ya existía.

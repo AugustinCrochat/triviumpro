@@ -652,6 +652,12 @@ def eager_first_images(grid_html, n=4):
     return grid_html.replace(' data-e', '')
 
 
+def hay_dato(v):
+    """Devuelve el valor si está cargado; '' si falta ("—", "-" o vacío)."""
+    t = str(v or '').strip()
+    return '' if t in ('', '—', '-') else t
+
+
 def product_card_html(prod, brands_by_slug, root, offers_by_sku=None):
     """Réplica estática de productCard() de site.js, para que el HTML traiga los links."""
     brand = brands_by_slug.get(prod.get('brand'), {})
@@ -668,19 +674,24 @@ def product_card_html(prod, brands_by_slug, root, offers_by_sku=None):
     logo = brand_logo_rel(prod.get('brand', ''))
     thumb_brand = (f'<span class="thumb-brand"><img src="{esc(root + logo)}" alt="{esc(brand_name)}"></span>'
                    if logo else '')
+    # Como site.js: sólo los datos cargados ("—" o "" no se muestran al comprador).
     specs = ''
-    if prod.get('capacity') or prod.get('lift_height'):
+    cap, alt = hay_dato(prod.get('capacity')), hay_dato(prod.get('lift_height'))
+    if not (cap or alt):
+        # Renglón invisible, como en site.js: alinea la grilla y deja el "Consultar precio" del CSS.
+        specs = '<div class="spec" style="visibility: hidden"><span>— <b>—</b></span><span>— <b>—</b></span></div>'
+    else:
         specs = ('<div class="spec">'
-                 f'<span>Capacidad <b>{esc(prod.get("capacity", "—"))}</b></span>'
-                 f'<span>Altura <b>{esc(prod.get("lift_height", "—"))}</b></span>'
-                 '</div>')
+                 + (f'<span>Capacidad <b>{esc(cap)}</b></span>' if cap else '')
+                 + (f'<span>Altura <b>{esc(alt)}</b></span>' if alt else '')
+                 + '</div>')
     price = price_tag_html(prod.get('sku', ''), offers_by_sku)
     return (
         f'<a class="prod-card" href="{esc(root)}producto/{esc(prod["slug"])}/">'
         f'<div class="thumb">{img}{thumb_brand}{origin_badge_html(prod, root)}</div>'
         f'<div class="body">'
-        f'<span class="brand-tag">{esc(brand_name)}</span>'
-        f'<h3>{esc(prod["name"])}</h3>'
+        + (f'<span class="brand-tag">{esc(brand_name)}</span>' if brand_name else '')
+        + f'<h3>{esc(prod["name"])}</h3>'
         f'{specs}'
         f'{price}'
         f'</div></a>'
@@ -815,10 +826,9 @@ def update_static_pages(catalog):
              f"desarmadoras para talleres y gomerías. Representantes oficiales de Rotary Lift y Hofmann.",
              f"{ORG_NAME} (ex Trivium Center): equipamiento para talleres"),
         'catalogo': ("Catálogo",
-             f"Catálogo completo: {n_prod} equipos para taller en {n_cat} categorías. "
-             f"Elevadores, alineadoras, balanceadoras y desarmadoras, con instalación "
-             f"y servicio en todo el país.",
-             f"Catálogo completo — {ORG_NAME}"),
+             f"{n_prod} equipos para taller y gomería en {n_cat} categorías: elevadores, "
+             f"alineadoras, balanceadoras y desarmadoras. Envíos y servicio técnico en todo el país.",
+             "Catálogo de equipos para taller: elevadores y alineadoras"),
         'instalacion-posventa-y-servicios': ("Servicios",
              "Instalación, puesta en marcha, mantenimiento preventivo y servicio "
              "post-venta de equipamiento de taller en todo el país.",
@@ -831,7 +841,7 @@ def update_static_pages(catalog):
         'equipos': ("Equipos",
              f"Elevadores, alineadoras, balanceadoras y desarmadoras para talleres y gomerías. "
              f"Línea económica {ORG_NAME} y premium de marcas importadas.",
-             f"Elevadores, alineadoras, balanceadoras y desarmadoras — {ORG_NAME}"),
+             "Elevadores, alineadoras, balanceadoras y desarmadoras"),
         'contacto': ("Contacto",
              "Pedí tu cotización de equipamiento para taller. Atendemos consultas "
              "técnicas y comerciales en todo el país.",
@@ -846,9 +856,9 @@ def update_static_pages(catalog):
         'envios-y-entregas': ("Envíos y entregas", "Envíos de equipamiento para taller a todo el país: costo y plazo según destino, retiro en Buenos Aires y recepción del equipo. Instalación aparte.", f"Envíos y entregas — {ORG_NAME}"),
         'politica-de-privacidad': ("Política de privacidad", "Cómo Trivium Pro trata tus datos personales: qué datos recolectamos, para qué los usamos, con quién los compartimos y cómo ejercer tus derechos.", f"Política de privacidad — {ORG_NAME}"),
         'blog': ("Blog",
-             "Notas técnicas sobre equipamiento de taller: cómo elegir elevadores "
-             "y alineadoras, montar una gomería y mantener tus equipos.",
-             f"Blog y noticias — {ORG_NAME}"),
+             "Notas técnicas para talleres y gomerías: alineación, balanceo, elevadores, "
+             "desarmadoras y gestión del taller. Cómo elegir, instalar y mantener cada equipo.",
+             f"Blog técnico para talleres y gomerías — {ORG_NAME}"),
     }
 
     for carpeta, (nombre, desc, titulo) in paginas.items():
@@ -1299,7 +1309,7 @@ def main():
             spec_rows = [(k, prod.get(v)) for k, v in
                          (("Capacidad", 'capacity'), ("Altura de elevación", 'lift_height'),
                           ("SKU", 'sku'))]
-            spec_rows = [(k, v) for k, v in spec_rows if v]
+            spec_rows = [(k, v) for k, v in spec_rows if hay_dato(v)]
             if spec_rows:
                 specs = ('<dl class="pd-specs">' +
                          ''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k, v in spec_rows) +
