@@ -1955,16 +1955,17 @@
       "lift_height": "—",
       "summary": "Carro de 1 tonelada para trasladar ruedas de camión",
       "bullets": [
-        "Capacidad: 1 ton",
-        "Peso: 68 kg",
-        "Tamaño del producto: 104*109*89 cm"
+        "Para retirar y montar de forma rápida y segura ruedas grandes industriales, comerciales o agrícolas.",
+        "Ariete hidráulico de alta velocidad para un ajuste rápido y preciso.",
+        "Marco de acero soldado que se inclina para posicionar el neumático con precisión.",
+        "Capacidad de 1 tonelada."
       ],
       "badges": [],
       "image": "assets/img/productos/trx10001.webp",
       "images": [
         "assets/img/productos/trx10001.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/128-ficha-trx10001-wheel-dolly-1-ton.pdf\"width=\"100%\" height=\"700\" \n\n\n\n type=\"application/pdf\">\n\n\n\n <p>Clic para <a href=\"assets/pdf/ficha-tecnica-carro-para-ruedas-de-camion.pdf\">Descargar PDF</a>.</p>"
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-carro-para-ruedas-de-camion.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TRX10001</li><li><strong>Capacidad:</strong> 1 t</li><li><strong>Peso:</strong> 68 kg</li><li><strong>Medidas:</strong> 104 x 109 x 89 cm</li></ul></div></div>"
     },
     {
       "sku": "1010205",
@@ -1976,17 +1977,18 @@
       "lift_height": "—",
       "summary": "Hidráulico de 3 toneladas con válvula de seguridad y ruedas de acero",
       "bullets": [
-        "La tecnología hidráulica simplifica la elevación, mientras que un marco más amplio y una válvula de derivación interna garantizan la seguridad.",
-        "El sistema de bypass de seguridad evita la sobrecarga y garantiza un funcionamiento seguro.",
-        "Ruedas de acero para la longevidad.",
-        "Diseño de calidad especial: los cilindros pulidos y tratados utilizan asientos de alto rendimiento."
+        "Bomba hidráulica de un pistón que levanta el brazo sin esfuerzo.",
+        "Protectores contra el polvo en el pistón y sellos que protegen el sistema hidráulico.",
+        "Válvula de derivación contra sobrecarga para evitar daños y lesiones.",
+        "Diseño compacto: entra debajo de vehículos bajos.",
+        "Ruedas de acero y cilindros pulidos y tratados que prolongan la vida de las juntas."
       ],
       "badges": [],
       "image": "assets/img/productos/t830018.webp",
       "images": [
         "assets/img/productos/t830018.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/130-ficha-t830018-criquet-carrito-3ton.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-carro-3-ton.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-carro-3-ton.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> T830018</li><li><strong>Capacidad:</strong> 3 t</li><li><strong>Altura mínima:</strong> 8,5 cm</li><li><strong>Altura máxima:</strong> 45,5 cm</li></ul></div></div>"
     },
     {
       "sku": "1010206",
@@ -1998,17 +2000,18 @@
       "lift_height": "—",
       "summary": "Hidráulico de 3 toneladas de bajo perfil, con válvula contra sobrecarga",
       "bullets": [
-        "La tecnología hidráulica simplifica la elevación, mientras que un marco más amplio y una válvula de derivación interna garantizan la seguridad.",
-        "El sistema de bypass de seguridad evita la sobrecarga y garantiza un funcionamiento seguro.",
-        "Ruedas de acero para la longevidad.",
-        "Diseño de calidad especial: los cilindros pulidos y tratados utilizan asientos de alto rendimiento."
+        "Criquet carro de bajo perfil: entra debajo de vehículos bajos.",
+        "Bomba hidráulica de un pistón que levanta el brazo sin esfuerzo.",
+        "Protectores contra el polvo en el pistón y sellos que protegen el sistema hidráulico.",
+        "Válvula de derivación contra sobrecarga para evitar daños y lesiones.",
+        "Ruedas de acero y cilindros pulidos y tratados que prolongan la vida de las juntas."
       ],
       "badges": [],
       "image": "assets/img/productos/t83508.webp",
       "images": [
         "assets/img/productos/t83508.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/129-ficha-t83508-criquet-carrito-3ton.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-carro-3-ton-bajo-perfil.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-carro-3-ton-bajo-perfil.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> T83508</li><li><strong>Capacidad:</strong> 3 t</li><li><strong>Altura mínima:</strong> 9,8 cm</li><li><strong>Altura máxima:</strong> 53,5 cm</li><li><strong>Peso:</strong> 43,3 kg</li><li><strong>Medidas del embalaje:</strong> 76 x 34,5 x 17 cm</li></ul></div></div>"
     },
     {
       "sku": "1010147",
@@ -2020,19 +2023,19 @@
       "lift_height": "—",
       "summary": "De 4 toneladas con bomba dual para levantar rápido, soldadura robusta",
       "bullets": [
-        "Levantamiento rápido con la bomba dual.",
-        "Soldadura robusta le otorga durabilidad y fiabilidad.",
-        "La manija desmontable de dos piezas con mango de goma facilita el bombeo.",
-        "Ruedas giratorias y anchas le otorgan mayor estabilidad.",
-        "Su altura mínima de 100 mm es ideal para los vehículos de chasis bajos.",
-        "Los cilindros cromados y los sellos de alta calidad proporcionan una larga vida sin fugas de aceite."
+        "Criquet profesional de 4 toneladas para uso diario intensivo en el taller.",
+        "Bomba dual para levantar rápido.",
+        "Soldadura robusta y manija desmontable de dos piezas con mango de goma.",
+        "Ruedas giratorias anchas que le dan estabilidad.",
+        "Altura de 100 a 508 mm: sirve para vehículos de chasis bajo y para la mayoría de los autos.",
+        "Cilindros cromados, sellos de calidad y sellos contra el polvo que evitan fugas de aceite."
       ],
       "badges": [],
       "image": "assets/img/productos/t84008.webp",
       "images": [
         "assets/img/productos/t84008.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/103-t84008-criquet-carro-4t.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-carro-para-taller-4-ton.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-carro-para-taller-4-ton.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> T84008</li><li><strong>Capacidad:</strong> 4 t</li><li><strong>Altura mínima:</strong> 100 mm</li><li><strong>Altura máxima:</strong> 508 mm</li><li><strong>Medidas:</strong> 730 x 376 x 175 mm</li><li><strong>Peso:</strong> 45,5 kg</li></ul></div></div>"
     },
     {
       "sku": "1010207",
@@ -2044,16 +2047,19 @@
       "lift_height": "—",
       "summary": "Neumático de 40/20/10 toneladas con mango largo y válvula contra sobrecarga",
       "bullets": [
-        "Cuenta con un potente motor neumático para elevaciones de carga nominal.",
-        "Sistema hidráulico de derivación incorporado para evitar sobrecargas de accidentes.",
-        "Mango extra largo para un fácil posicionamiento y movimiento."
+        "Motor neumático potente para levantar cargas pesadas.",
+        "Elevación rápida: el ariete llega antes a la carga.",
+        "Diseño compacto que entra entre dos ejes tándem.",
+        "Para ejes, vehículos agrícolas, maquinaria pesada y equipos industriales.",
+        "Sistema hidráulico de derivación que evita sobrecargas.",
+        "Mango extra largo para posicionarlo y moverlo con facilidad."
       ],
       "badges": [],
       "image": "assets/img/productos/tra40-3al.webp",
       "images": [
         "assets/img/productos/tra40-3al.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/126-ficha-tra40-3al-criquet-neumatico-3ton.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-neumatico-profesional-40-20-10-ton.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-neumatico-profesional-40-20-10-ton.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TRA40-3AL</li><li><strong>Capacidad:</strong> 40 / 20 / 10 t</li><li><strong>Altura mínima:</strong> 12,5 cm</li><li><strong>Altura máxima:</strong> 57 cm</li><li><strong>Peso:</strong> 44 kg</li></ul></div></div>"
     },
     {
       "sku": "1010155",
@@ -2065,19 +2071,16 @@
       "lift_height": "—",
       "summary": "De 15 toneladas para camión, altura de 180 a 720 mm",
       "bullets": [
-        "Capacidad: 15 Ton.",
-        "Altura Máxima: 720 mm",
-        "Altura Mínima: 180 mm",
-        "Altura ajustable: 60 mm",
-        "Peso: 260 Kg.",
-        "Tamaño: 2370 x 560 x 235 mm"
+        "Criquet carro de 15 toneladas para camiones.",
+        "Altura de 180 a 720 mm, con 60 mm de altura ajustable.",
+        "Certificación TÜV/GS y CE."
       ],
       "badges": [],
       "image": "assets/img/productos/tr150001.webp",
       "images": [
         "assets/img/productos/tr150001.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/104-tr150001-criquet-carro-15t.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-carro-para-camion-15-ton.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-carro-para-camion-15-ton.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TR150001</li><li><strong>Capacidad:</strong> 15 t</li><li><strong>Altura mínima:</strong> 180 mm</li><li><strong>Altura máxima:</strong> 720 mm</li><li><strong>Altura ajustable:</strong> 60 mm</li><li><strong>Peso:</strong> 260 kg</li><li><strong>Medidas:</strong> 2370 x 560 x 235 mm</li><li><strong>Certificación:</strong> TÜV/GS, CE</li></ul></div></div>"
     },
     {
       "sku": "1010213",
@@ -2089,10 +2092,12 @@
       "lift_height": "—",
       "summary": "De 1,5 toneladas, altura de 27 a 90 cm",
       "bullets": [
-        "Capacidad: 1.5 ton",
-        "Altura Mínima: 27 cm",
-        "Altura Máxima: 90 cm",
-        "Peso: 83 kg"
+        "Diseñado para instalar y extraer la transmisión; se adapta a la mayoría de las transmisiones.",
+        "Cabezal de montaje universal con amplio rango de inclinación hacia adelante y hacia atrás.",
+        "Sistema hidráulico manual con derivación que evita la sobreextensión y la sobrecarga.",
+        "Bajo perfil y cuatro ruedas giratorias de acero para maniobrar en todo el taller.",
+        "Cuerpo de acero, pintura sin plomo y pistón tratado y pulido para resistir el polvo.",
+        "Probado según los estándares ASME de confiabilidad y seguridad."
       ],
       "badges": [],
       "image": "assets/img/productos/criquet-baja-motor-1500-kilos.webp",
@@ -2100,7 +2105,7 @@
         "assets/img/productos/criquet-baja-motor-1500-kilos.webp",
         "assets/img/productos/criquet-baja-motor-1-5-ton-detalle-1.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/131-ficha-tre15001-criquet-para-transmision-15-ton.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-criquet-baja-motor-1-5-ton.pdf\">Descargar PDF</a>.",
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-criquet-baja-motor-1-5-ton.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TRE15001</li><li><strong>Capacidad:</strong> 1,5 t</li><li><strong>Altura mínima:</strong> 27 cm</li><li><strong>Altura máxima:</strong> 90 cm</li><li><strong>Peso:</strong> 83 kg</li></ul></div></div>",
       "image_captions": {
         "assets/img/productos/criquet-baja-motor-1-5-ton-detalle-1.webp": "Plato de apoyo con cadenas de sujeción"
       }
@@ -2115,10 +2120,11 @@
       "lift_height": "—",
       "summary": "Grúa hidráulica manual de 2 toneladas, de acero con pintura resistente",
       "bullets": [
-        "Construido de acero de alto grado y con los más altos estándares de la calidad para asegurar la durabilidad.",
-        "El acabado de pintura sin plomo se aplica después de un lavado químico a fondo para asegurar un acabado que otorgue una larga durabilidad y para ayudar a prevenir el óxido",
-        "Pintura resistente para una limpieza fácil de aceites, grasas y suciedades.",
-        "Unidad de cilindro hidráulico de acero, de gran diámetro, de alta calidad, da como resultado una menor presión de aceite necesaria para mover la carga, lo que ayuda a reducir el desgaste y prolongar la vida útil"
+        "Grúa levanta motor de 2 toneladas con brazo regulable en 4 posiciones: 2, 1,5, 1 y ½ tonelada.",
+        "Gato hidráulico de 8 toneladas con cilindro de gran diámetro, que reduce el desgaste.",
+        "Patas desmontables que se pliegan en vertical para guardarla, con pasadores de bloqueo.",
+        "Seis ruedas que giran 360° para moverla en cualquier dirección.",
+        "Acero de alta resistencia con pintura sin plomo, fácil de limpiar y resistente al óxido."
       ],
       "badges": [],
       "image": "assets/img/productos/t32002x.webp",
@@ -2126,7 +2132,7 @@
         "assets/img/productos/t32002x.webp",
         "assets/img/productos/levanta-motor-2-ton-hidraulica-manual-detalle-1.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/109-t32002x-levanta-motor-2t.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-levanta-motor-2-ton-hidraulica-manual.pdf\">Descargar PDF</a>.",
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-levanta-motor-2-ton-hidraulica-manual.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> T32002X</li><li><strong>Capacidad:</strong> 2 t</li><li><strong>Posiciones del brazo:</strong> 2 t, 1,5 t, 1 t y ½ t</li><li><strong>Gato hidráulico:</strong> 8 t</li><li><strong>Ruedas:</strong> 6, giro de 360°</li><li><strong>Medidas plegada:</strong> 84 x 85 x 152 cm</li><li><strong>Medidas de trabajo:</strong> 163 x 102 x 152 cm</li></ul></div></div>",
       "image_captions": {
         "assets/img/productos/levanta-motor-2-ton-hidraulica-manual-detalle-1.webp": "Pluma con gancho, marcada con la capacidad según la extensión"
       }
@@ -2141,15 +2147,18 @@
       "lift_height": "—",
       "summary": "Nivela el motor durante el montaje, hasta 500 kg y solo 4,5 kg",
       "bullets": [
-        "Capacidad: 500 kg",
-        "Peso: 4.5 kg"
+        "Facilita la extracción y el reemplazo del motor.",
+        "Nivelador universal para manejar y posicionar el motor; se usa con montacargas o grúas de motor.",
+        "Mango giratorio para ajustar fácilmente el ángulo de la carga.",
+        "Sirve también para motores, diferenciales, transmisiones y otras cargas pesadas.",
+        "Probado según los estándares ASME PASE de confiabilidad y seguridad."
       ],
       "badges": [],
       "image": "assets/img/productos/trf20501.webp",
       "images": [
         "assets/img/productos/trf20501.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/125-ficha-trf20501-nivelador-de-motor.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-nivelador-de-motor-500-kg.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-nivelador-de-motor-500-kg.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TRF20501</li><li><strong>Capacidad:</strong> 500 kg</li><li><strong>Peso:</strong> 4,5 kg</li></ul></div></div>"
     },
     {
       "sku": "1010214",
@@ -2173,7 +2182,7 @@
       "images": [
         "assets/img/productos/tw05001.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/124-ficha-tw05001-soporte-de-motor.pdf\"width=\"100%\" height=\"700\" \n\n\n\n type=\"application/pdf\">\n\n\n\n <p>Clic para <a href=\"assets/pdf/ficha-tecnica-soporte-motor-500-kg.pdf\">Descargar PDF</a>.</p>"
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-soporte-motor-500-kg.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TW05001</li><li><strong>Capacidad:</strong> 500 kg</li><li><strong>Largo de la viga transversal:</strong> 1500 mm</li><li><strong>Peso:</strong> 16 kg</li></ul></div></div>"
     },
     {
       "sku": "1010157",
@@ -2185,16 +2194,17 @@
       "lift_height": "—",
       "summary": "Soporte de motor para hasta 680 kg",
       "bullets": [
-        "Capacidad: 680 kg",
-        "Tamaño del producto: 810 x 825 x 875 mm",
-        "Peso neto: 33 kg"
+        "Soporte de motor con capacidad de hasta 680 kg.",
+        "Plegable: ocupa poco lugar cuando no se usa.",
+        "Cuatro patas y marco grande y robusto.",
+        "Cabezal de montaje de 4 agujeros que gira 360°, ideal para bloques y motores grandes."
       ],
       "badges": [],
       "image": "assets/img/productos/soporte-motor.webp",
       "images": [
         "assets/img/productos/soporte-motor.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/108-t26801-soporte-motor-681kg.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-soporte-para-motor-680-kg.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-soporte-para-motor-680-kg.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> T26801</li><li><strong>Capacidad:</strong> 680 kg</li><li><strong>Medidas:</strong> 810 x 825 x 875 mm</li><li><strong>Peso neto:</strong> 33 kg</li></ul></div></div>"
     },
     {
       "sku": "1010150",
@@ -2206,16 +2216,17 @@
       "lift_height": "—",
       "summary": "Mesa hidráulica a pedal de 360 kg que eleva hasta 1,3 m",
       "bullets": [
-        "Para levantar y bajar carga pesada de manera muy fácil",
-        "Funciona con un pedal de pie de manera hidráulica",
-        "Liberación de presión montada en el mango"
+        "Para levantar y bajar cargas pesadas con facilidad.",
+        "Accionamiento hidráulico con pedal.",
+        "Liberación de presión montada en el mango.",
+        "Rango de elevación de 360 a 1290 mm."
       ],
       "badges": [],
       "image": "assets/img/productos/tc04001.webp",
       "images": [
         "assets/img/productos/tc04001.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/107-tp04001-mesa-hidraulica-360kg.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-mesa-hidraulica-360-kg-eleva-1-3-metros.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-mesa-hidraulica-360-kg-eleva-1-3-metros.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TP04001</li><li><strong>Capacidad:</strong> 362 kg</li><li><strong>Rango de elevación:</strong> 360 a 1290 mm</li><li><strong>Peso:</strong> 104 kg</li><li><strong>Medidas del embalaje:</strong> 1035 x 540 x 380 mm</li></ul></div></div>"
     },
     {
       "sku": "1010146",
@@ -2252,8 +2263,9 @@
       "lift_height": "—",
       "summary": "Extractor de masa deslizante de 2,5 kg para trabajos de taller",
       "bullets": [
-        "Peso: 10.5 kg",
-        "Tamaño del pack: 60 x 26 x 25 cm"
+        "Juego de martillo deslizante de eje universal: martillo de 2,5 kg con eje de 570 mm.",
+        "Se arma de ocho formas: extractor externo e interno de tres y de dos mordazas, adaptador de llave, extractor de labios, de cubos y de abolladuras.",
+        "Extractor de tres mordazas: capacidad interna de 35 a 110 mm y externa de 50 a 140 mm."
       ],
       "badges": [],
       "image": "assets/img/productos/juego-extractor-de-masa-deslizante-2.5-kg-en-estuche.webp",
@@ -2261,7 +2273,7 @@
         "assets/img/productos/juego-extractor-de-masa-deslizante-2.5-kg-en-estuche.webp",
         "assets/img/productos/juego-extractor-de-masa-deslizante-2-5-kg-detalle-1.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/121-ficha-trhs-e1301-herramienta-de-reparacion.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-juego-extractor-de-masa-deslizante-2-5-kg.pdf\">Descargar PDF</a>.",
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-juego-extractor-de-masa-deslizante-2-5-kg.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TRHS-E1301</li><li><strong>Martillo deslizante:</strong> 2,5 kg, eje de 570 mm</li><li><strong>Capacidad interna:</strong> 35 a 110 mm</li><li><strong>Capacidad externa:</strong> 50 a 140 mm</li><li><strong>Peso:</strong> 10,5 kg</li><li><strong>Medidas del embalaje:</strong> 60 x 26 x 25 cm</li></ul></div></div>",
       "image_captions": {
         "assets/img/productos/juego-extractor-de-masa-deslizante-2-5-kg-detalle-1.webp": "Masa deslizante y garras de extracción"
       }
@@ -2297,18 +2309,18 @@
       "lift_height": "—",
       "summary": "Carro porta herramientas de tres bandejas con cuatro ruedas, dos con freno",
       "bullets": [
-        "Uso: Herramientas",
-        "Estilo: Despliegue",
-        "Cantidad de ruedas: 4 (dos giratorias c/freno)",
-        "Material: Acero",
-        "Tratamiento de la superficial: Galvanizado"
+        "Carro de tres estantes para herramientas.",
+        "Acero galvanizado.",
+        "Cuatro ruedas: dos giratorias con freno.",
+        "Capacidad de carga de 150 kg.",
+        "Certificación ISO y CE."
       ],
       "badges": [],
       "image": "assets/img/productos/carro-de-tres-bandejas-para-taller.webp",
       "images": [
         "assets/img/productos/carro-de-tres-bandejas-para-taller.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/80-ficha-mesa-tc302-3bandejas.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-carro-de-tres-bandejas-para-taller.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-carro-de-tres-bandejas-para-taller.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TC302</li><li><strong>Capacidad de carga:</strong> 150 kg</li><li><strong>Medidas con ruedas:</strong> 71,9 x 36,5 x 78 cm</li><li><strong>Peso neto:</strong> 13 kg</li><li><strong>Material:</strong> Acero galvanizado</li><li><strong>Certificación:</strong> ISO, CE</li></ul></div></div>"
     },
     {
       "sku": "1010033",
@@ -2320,11 +2332,11 @@
       "lift_height": "—",
       "summary": "Carro de acero galvanizado de dos cajones, soporta 150 kg",
       "bullets": [
-        "Material: Acero galvanizado",
-        "Peso neto: 23,5 kg",
-        "Capacidad de carga: 150 Kg",
-        "Cantidad de ruedas: 4 (dos giratorias c/freno)",
-        "Medidas con ruedas: 71,2 x 44 x 81,4 cm"
+        "Mesa de trabajo con dos cajones y porta rollo de papel.",
+        "Acero galvanizado.",
+        "Cuatro ruedas neumáticas: dos giratorias con freno.",
+        "Capacidad de carga de 150 kg.",
+        "Certificación ISO y CE."
       ],
       "badges": [],
       "image": "assets/img/productos/tc333-x.webp",
@@ -2332,7 +2344,7 @@
         "assets/img/productos/tc333-x.webp",
         "assets/img/productos/carro-de-dos-cajones-para-taller-detalle-1.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/81-ficha-mesa-tc333-x-2-cajones.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-carro-de-dos-cajones-para-taller.pdf\">Descargar PDF</a>.",
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-carro-de-dos-cajones-para-taller.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TC333-X</li><li><strong>Capacidad de carga:</strong> 150 kg</li><li><strong>Medidas con ruedas:</strong> 71,2 x 44 x 81,4 cm</li><li><strong>Peso neto:</strong> 23,5 kg</li><li><strong>Material:</strong> Acero galvanizado</li><li><strong>Certificación:</strong> ISO, CE</li></ul></div></div>",
       "image_captions": {
         "assets/img/productos/carro-de-dos-cajones-para-taller-detalle-1.webp": "Dos cajones con correderas"
       }
@@ -2369,13 +2381,18 @@
       "capacity": "—",
       "lift_height": "—",
       "summary": "Mueble móvil porta herramientas de seis bandejas para el taller",
-      "bullets": [],
+      "bullets": [
+        "Carro porta herramientas con seis cajones y estantes que se deslizan suavemente sobre guías.",
+        "Gran capacidad para guardar las herramientas y accesorios de reparación y mantenimiento.",
+        "Ruedas para moverlo con facilidad por el taller.",
+        "Cajones de 58,9 x 40,9 cm en tres alturas: 4,8, 10 y 15,3 cm (dos de cada una)."
+      ],
       "badges": [],
       "image": "assets/img/productos/tbr3006-x.webp",
       "images": [
         "assets/img/productos/tbr3006-x.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/mesa-tbr3006-x-6-cajones-para-taller.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-seis-bandejas.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-seis-bandejas.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TBR3006-X</li><li><strong>Medidas:</strong> 68,8 x 45,8 x 73,5 cm</li><li><strong>Medidas con ruedas:</strong> 68,8 x 43,5 x 88,5 cm</li><li><strong>Cajones:</strong> 6 (58,9 x 40,9 cm)</li><li><strong>Peso:</strong> 64,5 kg</li></ul></div></div>"
     },
     {
       "sku": "1010047",
@@ -2386,13 +2403,18 @@
       "capacity": "—",
       "lift_height": "—",
       "summary": "Caja porta herramientas para usar sobre la mesa de trabajo",
-      "bullets": [],
+      "bullets": [
+        "Caja porta herramientas de cuatro cajones con bandeja superior.",
+        "Cajones que se deslizan suavemente sobre guías.",
+        "Bandeja superior de 66,6 x 31,2 cm.",
+        "Tres cajones de 4,8 cm y uno de 10 cm de alto."
+      ],
       "badges": [],
       "image": "assets/img/productos/tbt3004-x.webp",
       "images": [
         "assets/img/productos/tbt3004-x.webp"
       ],
-      "html_description": "<div style=\"text-align: center;\">\n    <iframe src=\"assets/pdf/ficha-porta-herraminetas-tbt3004-x-4-cajones.pdf\"\n            width=\"100%\" \n            height=\"600px\"\n            style=\"border: none;\"\n            allow=\"fullscreen\">\n    </iframe>\n    <p><a href=\"assets/pdf/ficha-tecnica-caja-porta-herramientas-sobre-mesa.pdf\" download>Descargar PDF</a></p>\n</div>\n\n<style>\n    /* Ajuste para pantallas pequeñas */\n    @media (max-width: 767px) {\n        iframe {\n            height: 300px; /* Ajusta el alto para pantallas móviles */\n        }\n    }\n</style>\n"
+      "html_description": "<div style=\"text-align: center;\">\n    <iframe src=\"assets/pdf/ficha-porta-herraminetas-tbt3004-x-4-cajones.pdf\"\n            width=\"100%\" \n            height=\"600px\"\n            style=\"border: none;\"\n            allow=\"fullscreen\">\n    </iframe>\n    <p><a href=\"assets/pdf/ficha-tecnica-caja-porta-herramientas-sobre-mesa.pdf\" download>Descargar PDF</a></p>\n<div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TBT3004-X</li><li><strong>Medidas:</strong> 66,8 x 31,6 x 26,3 cm</li><li><strong>Bandeja superior:</strong> 66,6 x 31,2 x 5,3 cm</li><li><strong>Cajones:</strong> 3 de 58,9 x 27,9 x 4,8 cm y 1 de 58,9 x 27,9 x 10 cm</li><li><strong>Peso:</strong> 20,2 kg</li></ul></div></div>\n\n<style>\n    /* Ajuste para pantallas pequeñas */\n    @media (max-width: 767px) {\n        iframe {\n            height: 300px; /* Ajusta el alto para pantallas móviles */\n        }\n    }\n</style>\n"
     },
     {
       "sku": "1010056B",
@@ -2434,17 +2456,18 @@
       "lift_height": "—",
       "summary": "Carros de acero con cuatro ruedas giratorias y traba para mover vehículos",
       "bullets": [
-        "Construcción de acero resistente para mayor resistencia y durabilidad",
-        "Acabado resistente a la oxidación",
-        "Cada Carro tiene cuatro ruedas giratorias de 3 pulgadas y bloqueo de seguridad",
-        "Con empuñadura lateral de alta resistencia"
+        "Carros para mover vehículos dentro del taller.",
+        "Construcción de acero resistente con acabado antioxidante.",
+        "Cuatro ruedas giratorias de 3\" con traba de seguridad en cada carro.",
+        "Empuñadura lateral reforzada.",
+        "Capacidad de 680 kg."
       ],
       "badges": [],
       "image": "assets/img/productos/tc323.webp",
       "images": [
         "assets/img/productos/tc323.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/113-tc323-carro-autos-chocados.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-carros-para-traslado-de-vehiculos.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-carros-para-traslado-de-vehiculos.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TC323</li><li><strong>Capacidad:</strong> 680 kg</li><li><strong>Medidas:</strong> 41,2 x 30 x 11,5 cm</li><li><strong>Peso:</strong> 13,2 kg</li></ul></div></div>"
     },
     {
       "sku": "1010030B",
@@ -2456,18 +2479,19 @@
       "lift_height": "—",
       "summary": "Mueble móvil de tres bandejas con porta rollo de papel",
       "bullets": [
-        "Uso: Herramientas",
-        "Estilo: Despliegue",
-        "Porta Rollo de Papel",
-        "Material: Acero galvanizado",
-        "Peso neto: 46,5 kg"
+        "Carro de tres cajones y cajonera con tapa, con porta rollo de papel.",
+        "Acero galvanizado.",
+        "Mango lateral, cierre y bloqueo interno de seguridad.",
+        "Cajones con rodamientos y revestimiento interior.",
+        "Cuatro ruedas neumáticas: dos giratorias con freno.",
+        "Certificación ISO y CE."
       ],
       "badges": [],
       "image": "assets/img/productos/tbr6903-x.webp",
       "images": [
         "assets/img/productos/tbr6903-x.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/83-ficha-mesa-tbr6903x-3-cajones-y-1-cajonera.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-tres-bandejas.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-tres-bandejas.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TBR6903X</li><li><strong>Medidas con ruedas:</strong> 680 x 472 x 1014 mm</li><li><strong>Peso neto:</strong> 46,5 kg</li><li><strong>Material:</strong> Acero galvanizado</li><li><strong>Certificación:</strong> ISO, CE</li></ul></div></div>"
     },
     {
       "sku": "1010031B",
@@ -2479,17 +2503,20 @@
       "lift_height": "—",
       "summary": "Mueble móvil de seis cajones con guarda objetos, soporta 200 kg",
       "bullets": [
-        "Dimensiones: Con ruedas: 89 x 53 x 102,75 cm",
-        "Peso Neto: 85.2 Kg",
-        "Capacidad de carga de 200 kg",
-        "Sistema de cierre centralizado"
+        "Carro porta herramientas Deluxe de nivel profesional, con cajones de tres alturas.",
+        "Capacidad de carga de 200 kg.",
+        "Cuerpo de acero de alta resistencia y tapa superior de plástico ABS.",
+        "Cajones con rodamientos y revestimiento interior.",
+        "Cierre centralizado con llave para todos los compartimentos.",
+        "Compartimentos laterales; incluye 12 ganchos y 10 contenedores de plástico.",
+        "Dos ruedas giratorias y dos fijas."
       ],
       "badges": [],
       "image": "assets/img/productos/mueble-de-taller-premium.webp",
       "images": [
         "assets/img/productos/mueble-de-taller-premium.webp"
       ],
-      "html_description": "<div style=\"text-align: center;\"><iframe style=\"border: none;\" src=\"assets/pdf/ficha-mueble-de-taller-movil-tbr0107x-deluxe.pdf\" width=\"100%\" height=\"600px\">\n</iframe><a href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-seis-cajones-con-guarda-objetos.pdf\" download=\"\">Descargar PDF</a>\n\n</div>\n<style>\n    /* Ajuste para pantallas pequeñas */<br />\n    @media (max-width: 767px) {<br />\n        iframe {<br />\n            height: 300px; /* Ajusta el alto para pantallas móviles */<br />\n        }<br />\n    }<br />\n</style>"
+      "html_description": "<div style=\"text-align: center;\"><iframe style=\"border: none;\" src=\"assets/pdf/ficha-mueble-de-taller-movil-tbr0107x-deluxe.pdf\" width=\"100%\" height=\"600px\">\n</iframe><a href=\"assets/pdf/ficha-tecnica-mueble-movil-porta-herramientas-de-seis-cajones-con-guarda-objetos.pdf\" download=\"\">Descargar PDF</a>\n\n<div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> TBR0107X Deluxe</li><li><strong>Capacidad de carga:</strong> 200 kg</li><li><strong>Medidas con ruedas:</strong> 89 x 53 x 102,75 cm</li><li><strong>Peso neto:</strong> 85,2 kg</li></ul></div></div>\n<style>\n    /* Ajuste para pantallas pequeñas */<br />\n    @media (max-width: 767px) {<br />\n        iframe {<br />\n            height: 300px; /* Ajusta el alto para pantallas móviles */<br />\n        }<br />\n    }<br />\n</style>"
     },
     {
       "sku": "1010049",
@@ -2501,8 +2528,10 @@
       "lift_height": "—",
       "summary": "Corta (113 mm), con 678 Nm en reversa y 10.000 rpm libres",
       "bullets": [
-        "Ofrece un impresionante par máximo de 678 Nm en reversa, con una velocidad libre de 10.000 rpm.",
-        "Corto: solo 113 mm de longitud."
+        "Llave de impacto de 1/2\" con martillo reforzado y carcasa de composite.",
+        "Par máximo de 678 Nm en reversa y 10.000 rpm libres.",
+        "Muy corta: 113 mm de largo, para espacios reducidos.",
+        "Compacta y liviana."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2511,7 +2540,7 @@
       "images": [
         "assets/img/productos/llave-de-impacto-neumatica-kuani-ki-1478.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/100-ficha-kuani-pistolas-neumaticas-ki-1478.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1478.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1478.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1478</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Par máximo en reversa:</strong> 678 Nm</li><li><strong>Velocidad libre:</strong> 10.000 rpm</li><li><strong>Largo:</strong> 113 mm</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010048",
@@ -2523,10 +2552,10 @@
       "lift_height": "—",
       "summary": "1356 Nm de par máximo con 3 niveles de potencia y solo 2,3 kg",
       "bullets": [
-        "3 configuraciones de potencia.",
-        "El par máximo de 1356 Nm con 9.500 rpm en una pistola que pesa solo 2.30 kg",
-        "Excelente relación potencia-peso",
-        "Ergonómica, reduce la fatiga de la operación"
+        "Llave de impacto de 1/2\" con doble martillo y carcasa de composite.",
+        "Par máximo de 1356 Nm y 9.500 rpm, con solo 2,3 kg.",
+        "Tres niveles de potencia.",
+        "Ergonómica: reduce la fatiga en jornadas largas."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2535,7 +2564,7 @@
       "images": [
         "assets/img/productos/llave-pistola-neumatica-de-impacto-kuani-ki-1488.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/103-ficha-kuani-pistolas-neumaticas-ki-1488.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1488.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1488.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1488</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Par máximo:</strong> 1356 Nm</li><li><strong>Velocidad libre:</strong> 9.500 rpm</li><li><strong>Niveles de potencia:</strong> 3</li><li><strong>Peso:</strong> 2,3 kg</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010050",
@@ -2547,9 +2576,11 @@
       "lift_height": "—",
       "summary": "1085 Nm en reversa y avance limitado a 108 Nm, agarre TPR cómodo",
       "bullets": [
-        "Par de avance máximo limitado a 108 Nm",
-        "Par máximo en reversa a 1085 Nm",
-        "Cómodo agarre TPR"
+        "Llave de impacto de 1/2\" con doble martillo y carcasa de composite.",
+        "Par de avance limitado a 108 Nm: acerca la tuerca al par objetivo sin pasarse.",
+        "Par máximo en reversa de 1085 Nm.",
+        "Control de avance y reversa con una sola mano y agarre TPR.",
+        "Pensada para centros de reparación de neumáticos."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2558,7 +2589,7 @@
       "images": [
         "assets/img/productos/llave-pistola-neumatica-de-impacto-kuani-ki-1481.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/102-ficha-kuani-pistolas-neumaticas-ki-1481.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1481.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1481.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1481</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Par de avance:</strong> 108 Nm (limitado)</li><li><strong>Par máximo en reversa:</strong> 1085 Nm</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010051",
@@ -2570,12 +2601,11 @@
       "lift_height": "—",
       "summary": "Versión MT: 1085 Nm en reversa y avance limitado a 108 Nm",
       "bullets": [
-        "Par de avance máximo limitado a 108 Nm",
-        "Par máximo en reversa a 1085 Nm",
-        "Cómodo agarre TPR",
-        "Ajuste rápidamente la tuerca de la rueda cerca del par objetivo, pero sin exceder",
-        "Control F/R con una sola mano, suave y eficiente",
-        "Especialmente diseñado para centros de reparación de neumáticos"
+        "Llave de impacto de 1/2\" con doble martillo, carcasa de composite y limitador de torque.",
+        "Par de avance limitado a 108 Nm: acerca la tuerca al par objetivo sin pasarse.",
+        "Par máximo en reversa de 1085 Nm.",
+        "Control de avance y reversa con una sola mano y agarre TPR.",
+        "Pensada para centros de reparación de neumáticos; el ajuste final se hace con llave dinamométrica."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2584,7 +2614,7 @@
       "images": [
         "assets/img/productos/llave-de-impacto-neumatica-kuani-ki-1481-mt.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/106-ficha-kuani-pistolas-neumaticas-ki-1481-mt.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1481-mt.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1481-mt.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1481-MT</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Par de avance:</strong> 108 Nm (limitado)</li><li><strong>Par máximo en reversa:</strong> 1085 Nm</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010052",
@@ -2596,9 +2626,11 @@
       "lift_height": "—",
       "summary": "Crique neumática de 7000 rpm y solo 1,8 kg, ergonómica",
       "bullets": [
-        "Con 7.000 rpm en una llave que pesa solo 1.80 kg",
-        "Excelente relación potencia-peso",
-        "Ergonómica, reduce la fatiga de la operación"
+        "Llave crique neumática de 1/2\" con escape trasero: descarga el aire lejos del área de trabajo.",
+        "Admite una manguera de escape opcional.",
+        "Engranaje cónico mecanizado de precisión y mecanismo de martillo de bajo retroceso.",
+        "Mango de composite con inserto de goma para un agarre cómodo.",
+        "7.000 rpm con solo 1,8 kg."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2607,7 +2639,7 @@
       "images": [
         "assets/img/productos/llave-crique-neumatica-de-impacto-kuani-ki-1475a.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/107-ficha-kuani-crique-neumatico-ki-1475-a.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-1475-a.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-1475-a.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1475-A</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Velocidad libre:</strong> 7.000 rpm</li><li><strong>Peso:</strong> 1,8 kg</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010053",
@@ -2619,10 +2651,11 @@
       "lift_height": "—",
       "summary": "Crique neumática de 108 Nm con escape de aire giratorio de 360°",
       "bullets": [
-        "Genera 108 Nm de max torque con 210 rpm de velocidad libre",
-        "El escape de aire lateral giratorio de 360 ° dirige el flujo de aire fuera del lugar de trabajo",
-        "Diseño que prolonga la vida útil de la herramienta",
-        "Carcasa de aleación de aluminio para obtener el mejor valor y durabilidad"
+        "Llave crique neumática de 1/2\" para trabajo pesado.",
+        "Par máximo de 108 Nm y 210 rpm libres.",
+        "Escape de aire lateral giratorio de 360° que saca el aire del lugar de trabajo.",
+        "Cabeza sellada y carcasa enjaulada: la suciedad no entra y la cabeza no se deforma con carga.",
+        "Carcasa de aleación de aluminio."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2631,7 +2664,7 @@
       "images": [
         "assets/img/productos/llave-crique-neumatica-de-impacto-kuani-ki-2422.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/109-ficha-kuani-crique-neumatico-ki-2422.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-2422.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-2422.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-2422</li><li><strong>Encastre:</strong> 1/2&quot;</li><li><strong>Par máximo:</strong> 108 Nm</li><li><strong>Velocidad libre:</strong> 210 rpm</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010054",
@@ -2643,10 +2676,11 @@
       "lift_height": "—",
       "summary": "Crique neumática con 20% más de par y 3 veces más rápida",
       "bullets": [
-        "3 veces más rápido",
-        "20% de salida de par aumentada",
-        "La mejor relación potencia / peso de su clase",
-        "Diseño ergonómico para usar en espacios reducidos."
+        "Llave crique de impacto de 1/4\" con embrague de martillo Unicorn™.",
+        "Tres veces más rápida y con 20 % más de par que una llave crique tradicional, con menos retroceso.",
+        "Cabeza sellada que evita que entre suciedad al trinquete; carcasa metálica que la protege de deformaciones.",
+        "Empuñadura de composite que absorbe la vibración y aísla del frío.",
+        "Diseño ergonómico para espacios reducidos."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2655,7 +2689,7 @@
       "images": [
         "assets/img/productos/llave-crique-neumatica-de-impacto-kuani-ki-2223.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/108-ficha-kuani-crique-neumatico-ki-2223.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-2223.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-crique-neumatica-kuani-ki-2223.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-2223</li><li><strong>Encastre:</strong> 1/4&quot;</li><li><strong>Embrague:</strong> Martillo Unicorn™</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010057",
@@ -2667,10 +2701,10 @@
       "lift_height": "—",
       "summary": "2712 Nm de par máximo con 3 posiciones de potencia y 8,1 kg",
       "bullets": [
-        "Configuraciones de energía de 3 posiciones",
-        "Ofrece un impresionante par máximo de 2.712 Nm con un peso ultra ligero de 8.1 kg",
-        "Excelente relación potencia-peso",
-        "Elección premium en centros de servicio de neumáticos"
+        "Llave de impacto de 1\" con doble martillo y mango lateral.",
+        "Par máximo de 2.712 Nm con 8,1 kg.",
+        "Tres posiciones de potencia.",
+        "Elección premium en centros de servicio de neumáticos."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2679,7 +2713,7 @@
       "images": [
         "assets/img/productos/llave-crique-neumatica-de-impacto-kuani-ki-1838a.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/104-ficha-kuani-pistolas-neumaticas-ki-1838a-6.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1838a.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1838a.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1838A-6</li><li><strong>Encastre:</strong> 1&quot;</li><li><strong>Par máximo:</strong> 2.712 Nm</li><li><strong>Posiciones de potencia:</strong> 3</li><li><strong>Peso:</strong> 8,1 kg</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "1010058",
@@ -2691,11 +2725,10 @@
       "lift_height": "—",
       "summary": "3390 Nm de par máximo, 3 posiciones y embrague de martillo doble",
       "bullets": [
-        "Configuraciones de energía de 3 posiciones",
-        "Nuevo embrague de martillo doble para una operación duradera y equilibrada",
-        "Potencia de par máximo de 3390 Nm con velocidad libre de 4.500 rpm",
-        "Altamente eficiente y con durabilidad",
-        "Diseñado para demandas industriales y servicios de vehículos extremadamente intensivos"
+        "Llave de impacto de 1\" con nuevo embrague de martillo doble, para una operación duradera y equilibrada.",
+        "Par máximo de 3.390 Nm y 4.500 rpm libres.",
+        "Tres posiciones de potencia.",
+        "Para uso industrial y servicio intensivo de vehículos pesados."
       ],
       "badges": [
         "made-in-taiwan"
@@ -2704,7 +2737,7 @@
       "images": [
         "assets/img/productos/llave-crique-neumatica-de-impacto-kuani-ki-1845.webp"
       ],
-      "html_description": "<embed src=\"assets/pdf/105-ficha-kuani-pistolas-neumaticas-ki-1845-6.pdf\" type=\"application/pdf\" width=\"100%\" height=\"700\"></embed>\n\nClic para <a href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1845-6.pdf\">Descargar PDF</a>."
+      "html_description": "<div class=\"product-page-description\"><div class=\"product-page-button-container\"><a class=\"product-page-btn product-page-btn-pdf\" href=\"assets/pdf/ficha-tecnica-llave-de-impacto-neumatica-kuani-ki-1845-6.pdf\" target=\"_blank\" rel=\"noopener\">Ficha Técnica</a></div><div class=\"product-page-specs-section\"><h3 class=\"product-page-specs-title\">Especificaciones Técnicas</h3><ul class=\"product-page-specs-list\"><li><strong>Modelo:</strong> KI-1845-6</li><li><strong>Encastre:</strong> 1&quot;</li><li><strong>Par máximo:</strong> 3.390 Nm</li><li><strong>Velocidad libre:</strong> 4.500 rpm</li><li><strong>Posiciones de potencia:</strong> 3</li><li><strong>Origen:</strong> Taiwán</li></ul></div></div>"
     },
     {
       "sku": "P-3135",

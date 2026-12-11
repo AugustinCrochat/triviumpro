@@ -539,12 +539,38 @@ def quick_qa_html(prod, spec, offer, root, wa):
             '<noscript><style>.pd-qa-panel[hidden]{display:block}</style></noscript></section>')
 
 
+# Guías por tipo de taller que también se enlazan desde la categoría (además de CATEGORY_GUIDES):
+# sin esto, concesionaria, chapa y pintura o fábricas casi no recibían enlaces internos.
+CATEGORY_GUIDES_EXTRA = {
+    'elevadores': ['seguridad-y-certificacion-de-elevadores', 'equipos-premium-para-taller', 'equipos-de-taller-economicos'],
+    'elevadores-2-columnas': ['equipar-un-taller-mecanico', 'equipar-una-concesionaria'],
+    'elevadores-4-columnas': ['equipar-un-taller-de-tren-delantero', 'equipos-para-flotas-y-taller-propio'],
+    'elevadores-tijera': ['equipar-un-taller-de-detailing', 'equipar-un-taller-de-chapa-y-pintura'],
+    'elevadores-pesados': ['equipos-para-flotas-y-taller-propio', 'equipos-para-fabricas-y-plantas-industriales'],
+    'elevadores-motos': ['equipar-un-taller-mecanico'],
+    'alineadoras': ['equipar-un-taller-de-tren-delantero', 'equipar-una-concesionaria'],
+    'balanceadoras': ['equipar-una-gomeria', 'equipos-premium-para-taller'],
+    'desarmadoras': ['equipar-una-gomeria', 'equipos-de-taller-economicos'],
+    'herramientas-neumaticas': ['herramientas-y-maquinas-para-taller', 'equipos-para-fabricas-y-plantas-industriales'],
+    'equipamiento-taller': ['herramientas-y-maquinas-para-taller', 'equipar-un-taller-mecanico'],
+    'muebles-taller': ['herramientas-y-maquinas-para-taller'],
+    'accesorios-balanceo': ['herramientas-y-maquinas-para-taller'],
+    'aire-comprimido': ['equipos-para-fabricas-y-plantas-industriales', 'equipar-un-taller-de-chapa-y-pintura'],
+}
+
+
 def guide_link_html(slug, root):
+    from guias_content import GUIAS
+    h1 = {g['slug']: g['h1'] for g in GUIAS}
     g = CATEGORY_GUIDES.get(slug)
-    if not g:
+    links = []
+    if g:
+        links.append((g[0], g[1]))
+    links += [(s, h1[s]) for s in CATEGORY_GUIDES_EXTRA.get(slug, []) if s in h1 and (not g or s != g[0])]
+    if not links:
         return ''
-    return (f'<div class="container"><h2>Antes de comprar</h2>'
-            f'<p><a href="{esc(root)}guias/{esc(g[0])}/">{esc(g[1])} →</a></p></div>')
+    return ('<div class="container"><h2>Antes de comprar</h2>'
+            + ''.join(f'<p><a href="{esc(root)}guias/{esc(s)}/">{esc(t)} →</a></p>' for s, t in links) + '</div>')
 
 
 def blog_links_html(title, slugs, blog_by_slug, root):

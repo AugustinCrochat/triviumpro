@@ -631,5 +631,783 @@
     "Alemania"
    ]
   ]
+ },
+ "nivelador-de-motor-500-kg": {
+  "modelo": "TRF20501",
+  "specs": [
+   [
+    "Modelo",
+    "TRF20501"
+   ],
+   [
+    "Capacidad",
+    "500 kg"
+   ],
+   [
+    "Peso",
+    "4,5 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/125-ficha-trf20501-nivelador-de-motor.pdf"
+ },
+ "carro-para-ruedas-de-camion": {
+  "modelo": "TRX10001",
+  "specs": [
+   [
+    "Modelo",
+    "TRX10001"
+   ],
+   [
+    "Capacidad",
+    "1 t"
+   ],
+   [
+    "Peso",
+    "68 kg"
+   ],
+   [
+    "Medidas",
+    "104 x 109 x 89 cm"
+   ]
+  ],
+  "fuente": "assets/pdf/128-ficha-trx10001-wheel-dolly-1-ton.pdf"
+ },
+ "criquet-neumatico-profesional-40-20-10-ton": {
+  "modelo": "TRA40-3AL",
+  "specs": [
+   [
+    "Modelo",
+    "TRA40-3AL"
+   ],
+   [
+    "Capacidad",
+    "40 / 20 / 10 t"
+   ],
+   [
+    "Altura mínima",
+    "12,5 cm"
+   ],
+   [
+    "Altura máxima",
+    "57 cm"
+   ],
+   [
+    "Peso",
+    "44 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/126-ficha-tra40-3al-criquet-neumatico-3ton.pdf"
+ },
+ "criquet-carro-para-camion-15-ton": {
+  "modelo": "TR150001",
+  "specs": [
+   [
+    "Modelo",
+    "TR150001"
+   ],
+   [
+    "Capacidad",
+    "15 t"
+   ],
+   [
+    "Altura mínima",
+    "180 mm"
+   ],
+   [
+    "Altura máxima",
+    "720 mm"
+   ],
+   [
+    "Altura ajustable",
+    "60 mm"
+   ],
+   [
+    "Peso",
+    "260 kg"
+   ],
+   [
+    "Medidas",
+    "2370 x 560 x 235 mm"
+   ],
+   [
+    "Certificación",
+    "TÜV/GS, CE"
+   ]
+  ],
+  "fuente": "assets/pdf/104-tr150001-criquet-carro-15t.pdf"
+ },
+ "criquet-baja-motor-1-5-ton": {
+  "modelo": "TRE15001",
+  "specs": [
+   [
+    "Modelo",
+    "TRE15001"
+   ],
+   [
+    "Capacidad",
+    "1,5 t"
+   ],
+   [
+    "Altura mínima",
+    "27 cm"
+   ],
+   [
+    "Altura máxima",
+    "90 cm"
+   ],
+   [
+    "Peso",
+    "83 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/131-ficha-tre15001-criquet-para-transmision-15-ton.pdf"
+ },
+ "soporte-motor-500-kg": {
+  "modelo": "TW05001",
+  "specs": [
+   [
+    "Modelo",
+    "TW05001"
+   ],
+   [
+    "Capacidad",
+    "500 kg"
+   ],
+   [
+    "Largo de la viga transversal",
+    "1500 mm"
+   ],
+   [
+    "Peso",
+    "16 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/124-ficha-tw05001-soporte-de-motor.pdf"
+ },
+ "soporte-para-motor-680-kg": {
+  "modelo": "T26801",
+  "specs": [
+   [
+    "Modelo",
+    "T26801"
+   ],
+   [
+    "Capacidad",
+    "680 kg"
+   ],
+   [
+    "Medidas",
+    "810 x 825 x 875 mm"
+   ],
+   [
+    "Peso neto",
+    "33 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/108-t26801-soporte-motor-681kg.pdf"
+ },
+ "mesa-hidraulica-360-kg-eleva-1-3-metros": {
+  "modelo": "TP04001",
+  "specs": [
+   [
+    "Modelo",
+    "TP04001"
+   ],
+   [
+    "Capacidad",
+    "362 kg"
+   ],
+   [
+    "Rango de elevación",
+    "360 a 1290 mm"
+   ],
+   [
+    "Peso",
+    "104 kg"
+   ],
+   [
+    "Medidas del embalaje",
+    "1035 x 540 x 380 mm"
+   ]
+  ],
+  "fuente": "assets/pdf/107-tp04001-mesa-hidraulica-360kg.pdf"
+ },
+ "juego-extractor-de-masa-deslizante-2-5-kg": {
+  "modelo": "TRHS-E1301",
+  "specs": [
+   [
+    "Modelo",
+    "TRHS-E1301"
+   ],
+   [
+    "Martillo deslizante",
+    "2,5 kg, eje de 570 mm"
+   ],
+   [
+    "Capacidad interna",
+    "35 a 110 mm"
+   ],
+   [
+    "Capacidad externa",
+    "50 a 140 mm"
+   ],
+   [
+    "Peso",
+    "10,5 kg"
+   ],
+   [
+    "Medidas del embalaje",
+    "60 x 26 x 25 cm"
+   ]
+  ],
+  "fuente": "assets/pdf/121-ficha-trhs-e1301-herramienta-de-reparacion.pdf"
+ },
+ "carro-de-tres-bandejas-para-taller": {
+  "modelo": "TC302",
+  "specs": [
+   [
+    "Modelo",
+    "TC302"
+   ],
+   [
+    "Capacidad de carga",
+    "150 kg"
+   ],
+   [
+    "Medidas con ruedas",
+    "71,9 x 36,5 x 78 cm"
+   ],
+   [
+    "Peso neto",
+    "13 kg"
+   ],
+   [
+    "Material",
+    "Acero galvanizado"
+   ],
+   [
+    "Certificación",
+    "ISO, CE"
+   ]
+  ],
+  "fuente": "assets/pdf/80-ficha-mesa-tc302-3bandejas.pdf"
+ },
+ "carro-de-dos-cajones-para-taller": {
+  "modelo": "TC333-X",
+  "specs": [
+   [
+    "Modelo",
+    "TC333-X"
+   ],
+   [
+    "Capacidad de carga",
+    "150 kg"
+   ],
+   [
+    "Medidas con ruedas",
+    "71,2 x 44 x 81,4 cm"
+   ],
+   [
+    "Peso neto",
+    "23,5 kg"
+   ],
+   [
+    "Material",
+    "Acero galvanizado"
+   ],
+   [
+    "Certificación",
+    "ISO, CE"
+   ]
+  ],
+  "fuente": "assets/pdf/81-ficha-mesa-tc333-x-2-cajones.pdf"
+ },
+ "mueble-movil-porta-herramientas-de-seis-bandejas": {
+  "modelo": "TBR3006-X",
+  "specs": [
+   [
+    "Modelo",
+    "TBR3006-X"
+   ],
+   [
+    "Medidas",
+    "68,8 x 45,8 x 73,5 cm"
+   ],
+   [
+    "Medidas con ruedas",
+    "68,8 x 43,5 x 88,5 cm"
+   ],
+   [
+    "Cajones",
+    "6 (58,9 x 40,9 cm)"
+   ],
+   [
+    "Peso",
+    "64,5 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/mesa-tbr3006-x-6-cajones-para-taller.pdf"
+ },
+ "caja-porta-herramientas-sobre-mesa": {
+  "modelo": "TBT3004-X",
+  "specs": [
+   [
+    "Modelo",
+    "TBT3004-X"
+   ],
+   [
+    "Medidas",
+    "66,8 x 31,6 x 26,3 cm"
+   ],
+   [
+    "Bandeja superior",
+    "66,6 x 31,2 x 5,3 cm"
+   ],
+   [
+    "Cajones",
+    "3 de 58,9 x 27,9 x 4,8 cm y 1 de 58,9 x 27,9 x 10 cm"
+   ],
+   [
+    "Peso",
+    "20,2 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/ficha-porta-herraminetas-tbt3004-x-4-cajones.pdf"
+ },
+ "carros-para-traslado-de-vehiculos": {
+  "modelo": "TC323",
+  "specs": [
+   [
+    "Modelo",
+    "TC323"
+   ],
+   [
+    "Capacidad",
+    "680 kg"
+   ],
+   [
+    "Medidas",
+    "41,2 x 30 x 11,5 cm"
+   ],
+   [
+    "Peso",
+    "13,2 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/113-tc323-carro-autos-chocados.pdf"
+ },
+ "mueble-movil-porta-herramientas-de-tres-bandejas": {
+  "modelo": "TBR6903X",
+  "specs": [
+   [
+    "Modelo",
+    "TBR6903X"
+   ],
+   [
+    "Medidas con ruedas",
+    "680 x 472 x 1014 mm"
+   ],
+   [
+    "Peso neto",
+    "46,5 kg"
+   ],
+   [
+    "Material",
+    "Acero galvanizado"
+   ],
+   [
+    "Certificación",
+    "ISO, CE"
+   ]
+  ],
+  "fuente": "assets/pdf/83-ficha-mesa-tbr6903x-3-cajones-y-1-cajonera.pdf"
+ },
+ "mueble-movil-porta-herramientas-de-seis-cajones-con-guarda-objetos": {
+  "modelo": "TBR0107X Deluxe",
+  "specs": [
+   [
+    "Modelo",
+    "TBR0107X Deluxe"
+   ],
+   [
+    "Capacidad de carga",
+    "200 kg"
+   ],
+   [
+    "Medidas con ruedas",
+    "89 x 53 x 102,75 cm"
+   ],
+   [
+    "Peso neto",
+    "85,2 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/ficha-mueble-de-taller-movil-tbr0107x-deluxe.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1478": {
+  "modelo": "KI-1478",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1478"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Par máximo en reversa",
+    "678 Nm"
+   ],
+   [
+    "Velocidad libre",
+    "10.000 rpm"
+   ],
+   [
+    "Largo",
+    "113 mm"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/100-ficha-kuani-pistolas-neumaticas-ki-1478.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1488": {
+  "modelo": "KI-1488",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1488"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Par máximo",
+    "1356 Nm"
+   ],
+   [
+    "Velocidad libre",
+    "9.500 rpm"
+   ],
+   [
+    "Niveles de potencia",
+    "3"
+   ],
+   [
+    "Peso",
+    "2,3 kg"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/103-ficha-kuani-pistolas-neumaticas-ki-1488.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1481": {
+  "modelo": "KI-1481",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1481"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Par de avance",
+    "108 Nm (limitado)"
+   ],
+   [
+    "Par máximo en reversa",
+    "1085 Nm"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/102-ficha-kuani-pistolas-neumaticas-ki-1481.pdf"
+ },
+ "llave-crique-neumatica-kuani-ki-1475-a": {
+  "modelo": "KI-1475-A",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1475-A"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Velocidad libre",
+    "7.000 rpm"
+   ],
+   [
+    "Peso",
+    "1,8 kg"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/107-ficha-kuani-crique-neumatico-ki-1475-a.pdf"
+ },
+ "llave-crique-neumatica-kuani-ki-2223": {
+  "modelo": "KI-2223",
+  "specs": [
+   [
+    "Modelo",
+    "KI-2223"
+   ],
+   [
+    "Encastre",
+    "1/4\""
+   ],
+   [
+    "Embrague",
+    "Martillo Unicorn™"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/108-ficha-kuani-crique-neumatico-ki-2223.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1838a": {
+  "modelo": "KI-1838A-6",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1838A-6"
+   ],
+   [
+    "Encastre",
+    "1\""
+   ],
+   [
+    "Par máximo",
+    "2.712 Nm"
+   ],
+   [
+    "Posiciones de potencia",
+    "3"
+   ],
+   [
+    "Peso",
+    "8,1 kg"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/104-ficha-kuani-pistolas-neumaticas-ki-1838a-6.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1845-6": {
+  "modelo": "KI-1845-6",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1845-6"
+   ],
+   [
+    "Encastre",
+    "1\""
+   ],
+   [
+    "Par máximo",
+    "3.390 Nm"
+   ],
+   [
+    "Velocidad libre",
+    "4.500 rpm"
+   ],
+   [
+    "Posiciones de potencia",
+    "3"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/105-ficha-kuani-pistolas-neumaticas-ki-1845-6.pdf"
+ },
+ "criquet-carro-3-ton": {
+  "modelo": "T830018",
+  "specs": [
+   [
+    "Modelo",
+    "T830018"
+   ],
+   [
+    "Capacidad",
+    "3 t"
+   ],
+   [
+    "Altura mínima",
+    "8,5 cm"
+   ],
+   [
+    "Altura máxima",
+    "45,5 cm"
+   ]
+  ],
+  "fuente": "assets/pdf/130-ficha-t830018-criquet-carrito-3ton.pdf"
+ },
+ "criquet-carro-3-ton-bajo-perfil": {
+  "modelo": "T83508",
+  "specs": [
+   [
+    "Modelo",
+    "T83508"
+   ],
+   [
+    "Capacidad",
+    "3 t"
+   ],
+   [
+    "Altura mínima",
+    "9,8 cm"
+   ],
+   [
+    "Altura máxima",
+    "53,5 cm"
+   ],
+   [
+    "Peso",
+    "43,3 kg"
+   ],
+   [
+    "Medidas del embalaje",
+    "76 x 34,5 x 17 cm"
+   ]
+  ],
+  "fuente": "assets/pdf/129-ficha-t83508-criquet-carrito-3ton.pdf"
+ },
+ "criquet-carro-para-taller-4-ton": {
+  "modelo": "T84008",
+  "specs": [
+   [
+    "Modelo",
+    "T84008"
+   ],
+   [
+    "Capacidad",
+    "4 t"
+   ],
+   [
+    "Altura mínima",
+    "100 mm"
+   ],
+   [
+    "Altura máxima",
+    "508 mm"
+   ],
+   [
+    "Medidas",
+    "730 x 376 x 175 mm"
+   ],
+   [
+    "Peso",
+    "45,5 kg"
+   ]
+  ],
+  "fuente": "assets/pdf/103-t84008-criquet-carro-4t.pdf"
+ },
+ "levanta-motor-2-ton-hidraulica-manual": {
+  "modelo": "T32002X",
+  "specs": [
+   [
+    "Modelo",
+    "T32002X"
+   ],
+   [
+    "Capacidad",
+    "2 t"
+   ],
+   [
+    "Posiciones del brazo",
+    "2 t, 1,5 t, 1 t y ½ t"
+   ],
+   [
+    "Gato hidráulico",
+    "8 t"
+   ],
+   [
+    "Ruedas",
+    "6, giro de 360°"
+   ],
+   [
+    "Medidas plegada",
+    "84 x 85 x 152 cm"
+   ],
+   [
+    "Medidas de trabajo",
+    "163 x 102 x 152 cm"
+   ]
+  ],
+  "fuente": "assets/pdf/109-t32002x-levanta-motor-2t.pdf"
+ },
+ "llave-de-impacto-neumatica-kuani-ki-1481-mt": {
+  "modelo": "KI-1481-MT",
+  "specs": [
+   [
+    "Modelo",
+    "KI-1481-MT"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Par de avance",
+    "108 Nm (limitado)"
+   ],
+   [
+    "Par máximo en reversa",
+    "1085 Nm"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/106-ficha-kuani-pistolas-neumaticas-ki-1481-mt.pdf"
+ },
+ "llave-crique-neumatica-kuani-ki-2422": {
+  "modelo": "KI-2422",
+  "specs": [
+   [
+    "Modelo",
+    "KI-2422"
+   ],
+   [
+    "Encastre",
+    "1/2\""
+   ],
+   [
+    "Par máximo",
+    "108 Nm"
+   ],
+   [
+    "Velocidad libre",
+    "210 rpm"
+   ],
+   [
+    "Origen",
+    "Taiwán"
+   ]
+  ],
+  "fuente": "assets/pdf/109-ficha-kuani-crique-neumatico-ki-2422.pdf"
  }
 }

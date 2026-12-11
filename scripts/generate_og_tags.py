@@ -226,6 +226,23 @@ POST_GUIDE_OVERRIDE = {
     # Caso de mantenimiento preventivo: la guía no aporta, la zona sí.
     'la-importancia-del-mantenimiento-preventivo-en-equipos-de-taller-caso-exitoso-lions-group': '',
 }
+# Segunda guía de la nota, por tipo de taller o de compra (la primera sale de POST_GUIDE_RULES).
+# Sin esto las guías por tipo de taller no recibían ningún enlace desde el blog. La primera
+# regla que coincide gana: el orden importa ("tuercas-y-bulones-de-seguridad" es de herramientas).
+POST_GUIDE_EXTRA_RULES = [
+    (('detailing',), 'equipar-un-taller-de-detailing'),
+    (('chapa', 'pintura', 'carroceria'), 'equipar-un-taller-de-chapa-y-pintura'),
+    (('concesionaria',), 'equipar-una-concesionaria'),
+    (('flota', 'camion', 'colectivo', '6x2', 'pesados'), 'equipos-para-flotas-y-taller-propio'),
+    (('tren-delantero', 'frenos', 'suspension', 'adas', 'esparragos', 'desalineado', 'desgaste-irregular'), 'equipar-un-taller-de-tren-delantero'),
+    (('taller-mecanico', 'electricos', 'layout', 'distribuir'), 'equipar-un-taller-mecanico'),
+    (('llave', 'herramienta', 'compresor', 'tuercas', 'criquet', 'extractor'), 'herramientas-y-maquinas-para-taller'),
+    (('seguridad', 'certificacion-ali', 'usado', 'mantenimiento-de-un-elevador'), 'seguridad-y-certificacion-de-elevadores'),
+    (('trivium-pro-vs', 'linea-economica', 'trivium-pro-la-linea', 'economic'), 'equipos-de-taller-economicos'),
+    (('premium', 'rotary-lift-o-trivium', 'challenger', 'hofmann-equipos'), 'equipos-premium-para-taller'),
+    (('rentable', 'cuanto-cuesta', 'cotizar', 'financ'), 'guia-de-compras-de-equipamiento-para-taller'),
+    (('fabrica', 'planta', 'industrial'), 'equipos-para-fabricas-y-plantas-industriales'),
+]
 POST_ZONE = {
     'formacion-tecnica-en-alineadora-3d-geoliner-630-en-neumaticos-pons-cordoba': 'cordoba',
     'instalamos-una-josam-cv-aligner-en-mendoza-tecnologia-snap-on-para-el-alineado-de-vehiculos-pesados': 'mendoza',
@@ -254,6 +271,11 @@ def post_guide_html(slug, root):
     if guide:
         items.append(f'<li><a href="{esc(root)}guias/{esc(guide["slug"])}/"><strong>{esc(guide["h1"])}</strong>'
                      f'<span>{esc(guide["description"])}</span></a></li>')
+    extra = next((g for words, g in POST_GUIDE_EXTRA_RULES if any(w in slug for w in words)), None)
+    guide2 = next((g for g in GUIAS if g['slug'] == extra and extra != guia_slug), None)
+    if guide2:
+        items.append(f'<li><a href="{esc(root)}guias/{esc(guide2["slug"])}/"><strong>{esc(guide2["h1"])}</strong>'
+                     f'<span>{esc(guide2["description"])}</span></a></li>')
     zone = next((z for z in ZONAS if z['slug'] == POST_ZONE.get(slug)), None)
     if zone:
         items.append(f'<li><a href="{esc(root)}zonas/{esc(zone["slug"])}/"><strong>{esc(zone["h1"])}</strong>'
