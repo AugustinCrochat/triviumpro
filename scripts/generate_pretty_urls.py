@@ -9,6 +9,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(BASE_DIR, 'data', 'catalog.json')
 from site_config import SITE_URL, ORG_NAME, load_chrome
 from dolar import dolar_blue_compra
+from categorias_content import CATEGORIAS, ELEVACION_DUDOSA, NOTAS_SUBCATEGORIA, TIPOS_ELEVADOR
 
 
 def esc(s):
@@ -658,6 +659,71 @@ def hay_dato(v):
     return '' if t in ('', '—', '-') else t
 
 
+def _num(v):
+    """'4.535 kg' -> 4535 (0 si no hay dato)."""
+    d = re.sub(r'\D', '', hay_dato(v).split(',')[0])
+    return int(d) if d else 0
+
+
+def categoria_elegir_html(slug, prods, cats_by_slug, brands_by_slug, offers_by_sku, root):
+    """Frase de entrada y sección "¿Cuál me conviene?" de la categoría (scripts/categorias_content.py).
+    Devuelve (lead, sección); vacíos si la categoría no tiene contenido propio."""
+    c = CATEGORIAS.get(slug)
+    if not c or not prods:
+        return '', ''
+    caps = [_num(p.get('capacity')) for p in prods if _num(p.get('capacity'))]
+    datos = {'min': _kg(min(caps)) if caps else '', 'max': _kg(max(caps)) if caps else '', 'n': len(prods)}
+    lead = esc(c['lead'].format(**datos))
+    elegir = c['elegir'].replace('{max}', datos['max']).replace('{min}', datos['min'])
+
+    if c['tabla'] == 'tipos':
+        filas = []
+        for sub, nombre, para in TIPOS_ELEVADOR:
+            ps = [p for p in prods if p.get('category') == sub]
+            if not ps:
+                continue
+            cs = [_num(p.get('capacity')) for p in ps if _num(p.get('capacity'))]
+            rango = (f'{_kg(min(cs))} a {_kg(max(cs))} kg' if cs and min(cs) != max(cs)
+                     else (f'{_kg(cs[0])} kg' if cs else ''))
+            filas.append(f'<tr><td><a href="{esc(root)}categoria/{esc(sub)}/">{esc(nombre)}</a></td>'
+                         f'<td>{esc(para)}</td><td class="num">{esc(rango)}</td><td class="num">{len(ps)}</td></tr>')
+        tabla = ('<div class="tabla-wrap"><table><thead><tr><th>Tipo</th><th>Para qué</th>'
+                 '<th>Capacidad</th><th>Modelos</th></tr></thead><tbody>' + ''.join(filas) + '</tbody></table></div>')
+    else:
+        cols = c['tabla']
+        titulos = {'cap': c.get('cap_titulo', 'Capacidad'), 'alt': 'Elevación', 'sello': 'Origen',
+                   'ideal': 'Para qué sirve', 'precio': 'Precio final'}
+        filas = []
+        for p in prods:
+            marca = brands_by_slug.get(p.get('brand'), {}).get('name', '')
+            celdas = [f'<td><a href="{esc(root)}producto/{esc(p["slug"])}/">{esc(html_lib.unescape(p["name"]))}</a>'
+                      + (f'<span class="marca">{esc(marca)}</span>' if marca else '') + '</td>']
+            for col in cols:
+                if col == 'cap':
+                    celdas.append(f'<td class="num">{esc(hay_dato(p.get("capacity")))}</td>')
+                elif col == 'alt':
+                    alt = '' if p.get('sku') in ELEVACION_DUDOSA else hay_dato(p.get('lift_height'))
+                    celdas.append(f'<td class="num">{esc(alt)}</td>')
+                elif col == 'sello':
+                    b = next((ORIGIN_BADGES[i] for i in (p.get('badges') or []) if i in ORIGIN_BADGES), None)
+                    celdas.append(f'<td>{esc(b["name"]) if b else ""}</td>')
+                elif col == 'ideal':
+                    celdas.append(f'<td>{esc(p.get("summary") or "")}</td>')
+                elif col == 'precio':
+                    o = (offers_by_sku or {}).get(p.get('sku'))
+                    txt = ('$ ' + f"{round(o['price']):,}".replace(',', '.')) if o and o.get('tienda') else 'Consultar'
+                    celdas.append(f'<td class="precio">{esc(txt)}</td>')
+            filas.append('<tr>' + ''.join(celdas) + '</tr>')
+        tabla = ('<div class="tabla-wrap"><table><thead><tr><th>Modelo</th>'
+                 + ''.join(f'<th>{esc(titulos[col])}</th>' for col in cols)
+                 + '</tr></thead><tbody>' + ''.join(filas) + '</tbody></table></div>')
+        if 'precio' in cols:
+            tabla += ('<p class="nota-precios">Precios en pesos con IVA incluido. La instalación se cotiza '
+                      'aparte. Los equipos sin precio se cotizan a medida.</p>')
+    seccion = f'<div class="container"><h2>¿Cuál me conviene?</h2>{elegir}{tabla}</div>'
+    return lead, seccion
+
+
 def product_card_html(prod, brands_by_slug, root, offers_by_sku=None):
     """Réplica estática de productCard() de site.js, para que el HTML traiga los links."""
     brand = brands_by_slug.get(prod.get('brand'), {})
@@ -1077,7 +1143,10 @@ def main():
             if faqs:
                 jsonld.append(faq_jsonld(faqs))
             posts_html = blog_links_html(
-                "Guías relacionadas", CATEGORY_BLOG_POSTS.get(slug, []), blog_by_slug, root2)
+                "Guías relacionadas", CATEGORY_BLOG_POSTS.get(slug) or NOTAS_SUBCATEGORIA.get(slug, []),
+                blog_by_slug, root2)
+            cat_lead, cat_elegir = categoria_elegir_html(
+                slug, prods, cats_by_slug, brands_by_slug, offers_by_sku, root2)
             posts_html = guide_link_html(slug, root2) + posts_html
             grid = ''.join(product_card_html(p, brands_by_slug, root2, offers_by_sku) for p in prods)
             grid = eager_first_images(grid)
@@ -1098,6 +1167,8 @@ def main():
                     'brand-list': sidebar_brands,
                     'origin-list': sidebar_origen,
                     'grid': grid,
+                    'cat-lead': cat_lead,
+                    'cat-elegir': cat_elegir,
                     'cat-faq': faq_html(f"Preguntas frecuentes sobre {nombre.lower()}", faqs),
                     'cat-posts': posts_html,
                 },
