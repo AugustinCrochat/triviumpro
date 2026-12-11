@@ -679,7 +679,8 @@ def categoria_elegir_html(slug, prods, cats_by_slug, brands_by_slug, offers_by_s
     if c['tabla'] == 'tipos':
         filas = []
         for sub, nombre, para in TIPOS_ELEVADOR:
-            ps = [p for p in prods if p.get('category') == sub]
+            extra = cats_by_slug.get(sub, {}).get('productos_extra') or []
+            ps = [p for p in prods if p.get('category') == sub or p['slug'] in extra]
             if not ps:
                 continue
             cs = [_num(p.get('capacity')) for p in ps if _num(p.get('capacity'))]
@@ -1081,7 +1082,10 @@ def main():
             slug = cat['slug']
             print(f"  -> categoria/{slug}/")
             fam = descendants(slug)
-            prods = [p for p in catalog['products'] if p.get('category') in fam]
+            # productos_extra: equipos que se muestran también acá sin cambiar su categoría
+            # (Pesados reúne los de mayor capacidad de 2 y 4 columnas).
+            extra = cat.get('productos_extra') or []
+            prods = [p for p in catalog['products'] if p.get('category') in fam or p['slug'] in extra]
             url = f"{SITE_URL}/categoria/{slug}/"
             tagline = cat.get('tagline') or ''
             # Las subcategorías de elevadores se llaman "Tijera" o "2 Columnas"

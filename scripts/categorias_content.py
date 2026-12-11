@@ -20,6 +20,7 @@ TIPOS_ELEVADOR = [
     ('elevadores-2-columnas', 'Dos columnas', 'Mecánica general: acceso total a la parte baja del vehículo, en poco espacio.'),
     ('elevadores-4-columnas', 'Cuatro columnas', 'Alineación, estacionamiento y vehículos pesados: el vehículo sube apoyado en las ruedas.'),
     ('elevadores-tijera', 'Tijera', 'Gomería, frenos y alineación, según el modelo; sin columnas.'),
+    ('elevadores-pesados', 'Pesados', 'Camiones, colectivos y camionetas largas: los modelos de mayor capacidad de 2 y 4 columnas.'),
     ('elevadores-motos', 'Motos', 'Plataforma con traba para la rueda delantera, de ascenso neumático o manual.'),
 ]
 
@@ -88,6 +89,20 @@ CATEGORIAS = {
             '<p>Para trabajos que exigen acceso total bajo el vehículo, como la transmisión o el escape '
             'completo, suele ser mejor un <a href="../elevadores-2-columnas/">elevador de dos columnas</a>. '
             'Más detalle en <a href="../../blog/elevador-tijera-tipos-capacidades-y-cual-elegir-para-tu-taller/">tipos de elevador tijera</a>.</p>'
+        ),
+        'tabla': ['cap', 'alt', 'ideal', 'precio'],
+    },
+    'elevadores-pesados': {
+        'lead': 'Elevadores para camiones, colectivos y camionetas largas, de {min} a {max} kg, '
+                'de dos y cuatro columnas.',
+        'elegir': (
+            '<p>Para vehículos pesados hay dos caminos. Un elevador de <strong>cuatro columnas</strong> de alta '
+            'capacidad levanta el vehículo apoyado en las ruedas: el Rotary Lift SM30S llega a {max} kg y tiene '
+            'certificación ALI Gold. Uno de <strong>dos columnas</strong> como el SPO16 Cargo, con brazos de tres '
+            'etapas, sirve para camionetas largas y camiones.</p>'
+            '<p>Elegí la capacidad con margen sobre el vehículo más pesado que vayas a levantar y revisá la '
+            'altura del local y el piso antes de comprar. Para armar el resto del taller, mirá '
+            '<a href="../../blog/como-montar-una-gomeria-para-camiones-y-vehiculos-pesados-equipos-necesarios/">cómo montar una gomería para camiones</a>.</p>'
         ),
         'tabla': ['cap', 'alt', 'ideal', 'precio'],
     },
@@ -188,6 +203,11 @@ NOTAS_SUBCATEGORIA = {
         'elevador-tijera-movil-para-detailing-por-que-conviene-y-como-elegirlo',
         'elevador-de-4-columnas-vs-elevador-de-tijera-largo-cual-elegir-para-alineacion',
         'que-tipo-de-elevador-elegir-para-cambio-de-aceite',
+    ],
+    'elevadores-pesados': [
+        'como-montar-una-gomeria-para-camiones-y-vehiculos-pesados-equipos-necesarios',
+        'elevador-de-4-columnas-para-que-sirve-capacidades-y-cuando-conviene',
+        'rotary-lift-en-argentina-elevadores-para-taller-linea-completa-y-certificacion-ali',
     ],
     'elevadores-motos': [
         'como-montar-un-taller-de-motos-elevador-y-equipamiento-necesario',

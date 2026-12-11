@@ -262,7 +262,9 @@ mountChrome('catalogo');
   if (catSlug) {
     const cat = categoryById(catSlug);
     const subs = CATALOG.categories.filter(c => c.parent === catSlug).map(c => c.slug);
-    results = CATALOG.products.filter(p => p.category === catSlug || subs.includes(p.category));
+    // productos_extra: equipos que también se muestran acá sin cambiar su categoría (ver catalog.json).
+    const extra = cat.productos_extra || [];
+    results = CATALOG.products.filter(p => p.category === catSlug || subs.includes(p.category) || extra.includes(p.slug));
     if (catSlug === 'elevadores' || brandSlug) {
       const order = ['elevadores-2-columnas', 'elevadores-4-columnas', 'elevadores-tijera', 'elevadores-pesados', 'elevadores-motos'];
       results.sort((a, b) => {

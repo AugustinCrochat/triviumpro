@@ -28,7 +28,12 @@
       "slug": "elevadores-pesados",
       "name": "Pesados",
       "parent": "elevadores",
-      "seo_name": "Elevadores para Camiones y Pesados"
+      "seo_name": "Elevadores para Camiones y Pesados",
+      "productos_extra": [
+        "elevador-cuatro-columnas-13608-kg-rotary-lift-sm30s",
+        "elevador-cuatro-columnas-8165-kg-rotary-lift-sm18",
+        "elevador-dos-columnas-7250-kg-rotary-lift-spo16-cargo"
+      ]
     },
     {
       "slug": "elevadores-motos",
