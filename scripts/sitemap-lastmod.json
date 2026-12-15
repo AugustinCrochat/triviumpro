@@ -28,40 +28,40 @@
 "hash": "77871404f3b310d3af730430cdf847518d4d74be"
 },
 "/categoria/balanceadoras/": {
-"date": "2026-12-12",
-"hash": "0088ce51a5265252cedf8d5dd6c2f19aaa913fa5"
+"date": "2026-12-15",
+"hash": "7834fa85b8365a67b5d1884b6c28141d60c9eecb"
 },
 "/categoria/desarmadoras/": {
-"date": "2026-12-12",
-"hash": "43c3eae14e1df8c6148ba63cd4429325e75c5141"
+"date": "2026-12-15",
+"hash": "5e87cf8773c0dbba4e154c25edd90ed960547982"
 },
 "/categoria/elevadores-2-columnas/": {
-"date": "2026-12-12",
-"hash": "7a88db4c7f80912e30f2ba5e7399774ba1b423c5"
+"date": "2026-12-15",
+"hash": "fe3facb37a1e09f690117236188bb6a0b33da277"
 },
 "/categoria/elevadores-4-columnas/": {
-"date": "2026-12-12",
-"hash": "b38abd3306bf5a0e395d4652540cba9dec50b4b4"
+"date": "2026-12-15",
+"hash": "a58d190977940edd5cfc22f0cd22ee357fbe2c13"
 },
 "/categoria/elevadores-motos/": {
-"date": "2026-12-12",
-"hash": "8bd259fbf59aad78e3ef7ea7ea30a43f2221ec80"
+"date": "2026-12-15",
+"hash": "9d60f79868b9805c836b411792a363b22fc2a30b"
 },
 "/categoria/elevadores-pesados/": {
 "date": "2026-12-12",
 "hash": "f27a6eee3e474a99488d6fba85a2007f5138f494"
 },
 "/categoria/elevadores-tijera/": {
-"date": "2026-12-12",
-"hash": "80c81d00dc977811fd089c7d93258ac20f2f46a7"
+"date": "2026-12-15",
+"hash": "3ad61e60bcbc97023ff9b34984a3dc28983f17ff"
 },
 "/categoria/elevadores/": {
-"date": "2026-12-12",
-"hash": "1ca82da8592e22eed0af884a662e11ea26fac261"
+"date": "2026-12-15",
+"hash": "58c3a7db79ccd150723d52a2c0e038d1034c4a9f"
 },
 "/categoria/equipamiento-taller/": {
-"date": "2026-12-12",
-"hash": "970cd184a1ec2e97b50b11a0049a5abd63512f73"
+"date": "2026-12-15",
+"hash": "9349291120b37d987231df3d4145a890c5aa4353"
 },
 "/categoria/herramientas-neumaticas/": {
 "date": "2026-12-12",
@@ -88,72 +88,72 @@
 "hash": "8a0ff13e356d3b6cf141013b7f49ea3354f1ab37"
 },
 "/guias/alineadoras-3d/": {
-"date": "2026-12-13",
-"hash": "03dd2018d0126161f470205641c86f724511eb76"
+"date": "2026-12-15",
+"hash": "9c5738e66d76aadd6e4e1610bb24708882d6fcff"
 },
 "/guias/balanceadoras-de-ruedas/": {
-"date": "2026-12-13",
-"hash": "cd6016e093f8f05fda62cfc7f1f44e1c2a7b96d2"
+"date": "2026-12-15",
+"hash": "b71af358f9b729498dd2ae3af40d9140b76f568a"
 },
 "/guias/desarmadoras-de-neumaticos/": {
-"date": "2026-12-13",
-"hash": "6bcc0d40716e99dd950a8fe30b916427699d4c1d"
+"date": "2026-12-15",
+"hash": "75fd605a9c3920ff5518191a534d7ff7e547cca3"
 },
 "/guias/elevadores-para-taller/": {
-"date": "2026-12-13",
-"hash": "f467d35b81a8f5c39830c2e28c5276f16b7b5f21"
+"date": "2026-12-15",
+"hash": "37618bcd41b4426b94dbf5a1b807419080cfabec"
 },
 "/guias/equipar-un-taller-de-chapa-y-pintura/": {
-"date": "2026-12-13",
-"hash": "6310972b05f428e7bc25bdff1fcbd93761b2906e"
+"date": "2026-12-15",
+"hash": "b7a08a2f6f230099f79e8410ee4094a43baa5c7f"
 },
 "/guias/equipar-un-taller-de-detailing/": {
-"date": "2026-12-13",
-"hash": "12048318d6a06ecd4ef33ac973dec3dc083745c3"
+"date": "2026-12-15",
+"hash": "1778e92d8811fb06474f14752097f315017f77fe"
 },
 "/guias/equipar-un-taller-de-tren-delantero/": {
-"date": "2026-12-13",
-"hash": "f93121ee33993bb58b9f1e29f536876a91f8a3c1"
+"date": "2026-12-15",
+"hash": "ab14118239efca3f163b0ef557ca78239a3f1625"
 },
 "/guias/equipar-un-taller-mecanico/": {
-"date": "2026-12-13",
-"hash": "0ad50f398a2ebf7d65e127a03685d1730286d1d9"
+"date": "2026-12-15",
+"hash": "caafd8617f891781ebd6fe84805c7661c7941358"
 },
 "/guias/equipar-una-concesionaria/": {
-"date": "2026-12-13",
-"hash": "7d08ca218c3470ae826deb32b7fd37a3885f7433"
+"date": "2026-12-15",
+"hash": "a902a85bb7be4abb0090697f7294f7c848ac7b5c"
 },
 "/guias/equipar-una-gomeria/": {
-"date": "2026-12-13",
-"hash": "e061e1fb90c9b99405feb7c0b9d10553423c96e5"
+"date": "2026-12-15",
+"hash": "51a699cb26f986d746b7754f8aa100d182a2469b"
 },
 "/guias/equipos-de-taller-economicos/": {
-"date": "2026-12-13",
-"hash": "dd1302dbdf72fa136e8859d3d763363bbbffdc6e"
+"date": "2026-12-15",
+"hash": "45a1e3327c1bfa4b20b9b66d7e0a9c010a2bbeb7"
 },
 "/guias/equipos-para-fabricas-y-plantas-industriales/": {
-"date": "2026-12-13",
-"hash": "b8cf447a3975af08c9753228190377c4ad181322"
+"date": "2026-12-15",
+"hash": "2fddc673fba2d5d34427339842f9b9820ce7eee9"
 },
 "/guias/equipos-para-flotas-y-taller-propio/": {
-"date": "2026-12-13",
-"hash": "e60100b613576465d857f619907fcc492ab20857"
+"date": "2026-12-15",
+"hash": "ceed846087a1b412a61e82a3ac4241c7ab6ff01b"
 },
 "/guias/equipos-premium-para-taller/": {
-"date": "2026-12-13",
-"hash": "192740fdd9fdb6093ba7837977ba7626f4682d8f"
+"date": "2026-12-15",
+"hash": "d7033b1c369feac88e903b762382f77d0baa0bd0"
 },
 "/guias/guia-de-compras-de-equipamiento-para-taller/": {
 "date": "2026-12-12",
 "hash": "90d2ad8ed709e0469f23e640db38f9a6a45861ef"
 },
 "/guias/herramientas-y-maquinas-para-taller/": {
-"date": "2026-12-13",
-"hash": "e55e74e9c2ed7f4f5ff65cdf20c80dccc4fd7212"
+"date": "2026-12-15",
+"hash": "bb3e8d2031b00e7a891234c2bc31f9765de50a4c"
 },
 "/guias/seguridad-y-certificacion-de-elevadores/": {
-"date": "2026-12-13",
-"hash": "99005632d4a0e1df76e04faabe86ae5131c0d2e0"
+"date": "2026-12-15",
+"hash": "584239292054c9d43a07dcf7a72b59ca80e6a9de"
 },
 "/instalacion-posventa-y-servicios/": {
 "date": "2026-12-12",
@@ -196,8 +196,8 @@
 "hash": "492f3f1c4f2f407a3db5f4dd7af49f68e6c8fb29"
 },
 "/marca/trivium-pro/": {
-"date": "2026-12-12",
-"hash": "8241205aae7724692562ff6f7d42a87aa90d5753"
+"date": "2026-12-15",
+"hash": "ce82d1e1b28088bcf49270d3b698cd21c3d7070a"
 },
 "/marcas/": {
 "date": "2026-12-12",
@@ -224,8 +224,8 @@
 "hash": "8e83e1fed400c7ddf1347f8812d4f4e442255839"
 },
 "/origen/marcado-ce/": {
-"date": "2026-12-12",
-"hash": "1a42c07856a97d58f93281556139a54d3463d136"
+"date": "2026-12-15",
+"hash": "8f17fb149154c7174e684d9b68473b0747133cd5"
 },
 "/origen/suecia/": {
 "date": "2026-12-12",
@@ -264,52 +264,52 @@
 "hash": "2f26770e94cb876e2e753d2aaa7452344b71794a"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-7100-pantalla-led/": {
-"date": "2026-12-12",
-"hash": "ca5d424f2e0fcebdde76f6ea0a9dc14841438a0a"
+"date": "2026-12-15",
+"hash": "0e814c5300f8fef59c31e90c1a34ed73eef4fb89"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-7200vci/": {
 "date": "2026-10-21",
 "hash": "b808b4f5432eda13dbe79754884faa84a40f6b6f"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-7400l/": {
-"date": "2026-12-12",
-"hash": "545be59cad08a5a22afb6d8ce9c45808e59987ed"
+"date": "2026-12-15",
+"hash": "09dde1afa4c2fd5d427961ecad7ecefc8d87caf8"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-7600p/": {
-"date": "2026-12-12",
-"hash": "54bf10c45a576a02c8b1a7c24efec61015e3c270"
+"date": "2026-12-15",
+"hash": "1c366d28bb1badb6a4269bb600932d4c10f41e54"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-7800-2p/": {
-"date": "2026-12-12",
-"hash": "8e6136b7a8eedf353465815a4bf61e40fa371647"
+"date": "2026-12-15",
+"hash": "b4a2c0e6d3b1f153258bd24529f261f143bd94e0"
 },
 "/producto/balanceadora-de-ruedas-hofmann-geodyna-9000p/": {
-"date": "2026-12-12",
-"hash": "ace47d30114303fcda330ef56f9c0a3671bc19a4"
+"date": "2026-12-15",
+"hash": "845d297fa7d565e23416b81a865cd2b2c8d0e160"
 },
 "/producto/balanceadora-de-ruedas-para-camion-u-850-150-kg-trivium-pro/": {
-"date": "2026-12-13",
-"hash": "f966bf2a1e703ea788b9a1e0f2be52d0e993e3ef"
+"date": "2026-12-15",
+"hash": "40d5a28e3690f8b3baffb6923967f62bb41feab9"
 },
 "/producto/balanceadora-de-ruedas-unite-g66/": {
-"date": "2026-12-13",
-"hash": "fbb17135b3c5dd3aaf4b265875b632c3f7f67c52"
+"date": "2026-12-15",
+"hash": "6aa8be8736642094cf374a0f364d7c812c017b52"
 },
 "/producto/balanceadora-de-ruedas-unite-s-901/": {
-"date": "2026-12-13",
-"hash": "737873fadb384549f73e53795d84391866f88ad5"
+"date": "2026-12-15",
+"hash": "97fb68181d6318b2b15a388ca41ce863b4712247"
 },
 "/producto/balanceadora-de-ruedas-unite-u-659/": {
 "date": "2026-10-21",
 "hash": "15e9d9f8b581d01f92fe0a59cb0b74b47dc754bd"
 },
 "/producto/balanceadora-para-ruedas-de-camion-hofmann-geodyna-980l/": {
-"date": "2026-12-12",
-"hash": "4b1b91bbc041a8467e25b8e6898b1aeca09b98cd"
+"date": "2026-12-15",
+"hash": "96b7f3dd003e370351431f2473af8437363b9e86"
 },
 "/producto/brazo-auxiliar-easymont/": {
-"date": "2026-12-12",
-"hash": "fecf2a859e7c47c009950b07df367b83626fa5d9"
+"date": "2026-12-15",
+"hash": "957b977337d82a624e9fb2e162f972af1339e143"
 },
 "/producto/caja-porta-herramientas-sobre-mesa/": {
 "date": "2026-12-12",
@@ -376,72 +376,72 @@
 "hash": "54b8eaac77c570de62a0396bff71d54ebc0d627f"
 },
 "/producto/desarmadora-de-neumaticos-hofmann-monty-1270/": {
-"date": "2026-12-12",
-"hash": "4ac22f9cf8e66c03f918eacf5052cda34f561368"
+"date": "2026-12-15",
+"hash": "c2ac7e0090a0afd5e6addc60609fa8a574cdf5cd"
 },
 "/producto/desarmadora-de-neumaticos-hofmann-monty-3300-20/": {
-"date": "2026-12-12",
-"hash": "d4407b12514d5bbd2e5727ff12e5b89934bc7a46"
+"date": "2026-12-15",
+"hash": "1c5f2a44794b7db158e2c76c5bb7303ee841b853"
 },
 "/producto/desarmadora-de-neumaticos-hofmann-monty-3300-24/": {
-"date": "2026-12-12",
-"hash": "c37fd9ee8fdc4f2c3f3bb1bdcad03b4d5e726f22"
+"date": "2026-12-15",
+"hash": "60fd17b7d6f9fef990c66487d6955ff7268f55c1"
 },
 "/producto/desarmadora-de-neumaticos-hofmann-monty-8800/": {
-"date": "2026-12-12",
-"hash": "eacba01b1c20f37109b89d4447081b2d2e3ea6f6"
+"date": "2026-12-15",
+"hash": "f20cf5e038fcfc4a1523794e44bf5e0ac924a49f"
 },
 "/producto/desarmadora-de-ruedas-con-brazo-auxiliar-pl-1256s-trivium-center/": {
-"date": "2026-12-13",
-"hash": "561db6dd7ff96fafb8e5ca1f4b0bc9a2337cf845"
+"date": "2026-12-15",
+"hash": "db0c322894a8d98f1a166e1f8db8b7e9670f2ad4"
 },
 "/producto/desarmadora-de-ruedas-para-camion-hofmann-monty-4250p/": {
-"date": "2026-12-12",
-"hash": "d190f491d733fc7e5b95561630feee92883ec740"
+"date": "2026-12-15",
+"hash": "6542a7541ed5e0cadaf91e0d3295085d2ed1c876"
 },
 "/producto/desarmadora-de-ruedas-unite-pl-1200u/": {
-"date": "2026-12-13",
-"hash": "f03e79904627f8d56891922e5e9b25f7e635b8f4"
+"date": "2026-12-15",
+"hash": "b41390234e28de2563b1b2480406c45ad9e6c009"
 },
 "/producto/dispositivo-de-fijacion-probike-haweka/": {
 "date": "2026-12-12",
 "hash": "17a4da8dee92b9e4524d36ccc4888454cdb05f5d"
 },
 "/producto/elevador-cuatro-cloumnas-4082kg-forward-lift-by-rotary-cr4t/": {
-"date": "2026-12-12",
-"hash": "1e14f762fc6b310415bba2f423f6576af1a87cf6"
+"date": "2026-12-15",
+"hash": "ba46204dbd559a8592a4983ad0733f03a189185b"
 },
 "/producto/elevador-cuatro-columnas-13608-kg-rotary-lift-sm30s/": {
-"date": "2026-12-12",
-"hash": "07af1b1c6c069b945a36d53dde8fb0d2b1f0d4c5"
+"date": "2026-12-15",
+"hash": "556865b7015b4464c81780dc8c44c95b4241b9ba"
 },
 "/producto/elevador-cuatro-columnas-5000-kg-con-kit-para-alineacion/": {
-"date": "2026-12-13",
-"hash": "9ae8ed47c67e2dbd011d0fbe8b8b8eb624fc9a5f"
+"date": "2026-12-15",
+"hash": "742c107f836a242d7be3cecea56b57702e577eb4"
 },
 "/producto/elevador-cuatro-columnas-6350-kg-rotary-lift-sm14l/": {
-"date": "2026-12-12",
-"hash": "653838d1db4edc2e6be7e98235e3d67d0223b26e"
+"date": "2026-12-15",
+"hash": "8cd0681895658753d1faa09eb6023a8f90a37a9f"
 },
 "/producto/elevador-cuatro-columnas-8165-kg-rotary-lift-sm18/": {
-"date": "2026-12-12",
-"hash": "8f8d01e61f217aa5089746afc13acbfd9bf5346c"
+"date": "2026-12-15",
+"hash": "5601be5cfb1a52fc2529e6d3ed6ce9408899f307"
 },
 "/producto/elevador-de-baterias-para-autos-electricos/": {
-"date": "2026-12-13",
-"hash": "30fd59060e1913eba70886237b45e5d0183be8e2"
+"date": "2026-12-15",
+"hash": "cafd6e8397851b6aff5542052bcce4d4c6b9cb38"
 },
 "/producto/elevador-de-estacionamiento-direct-lift-pro-park-8s/": {
-"date": "2026-12-12",
-"hash": "38d6e8cf281532925edfdf07f88d3006c91a8e46"
+"date": "2026-12-15",
+"hash": "ffa4a9680a614cd68c261c2c2163d92494c21b15"
 },
 "/producto/elevador-de-motos-453-kg-rotary-lift-procycle-dt/": {
-"date": "2026-12-12",
-"hash": "5159e8974d1713962efbec0d4dd78d785071684a"
+"date": "2026-12-15",
+"hash": "608549c5f6ace8a9be1567872730bff821e29760"
 },
 "/producto/elevador-de-motos-453-kg-rotary-lift-procycle-xlt-dt/": {
-"date": "2026-12-12",
-"hash": "d9f166737e0ca61bd2928c8bce60bbc76457fe4d"
+"date": "2026-12-15",
+"hash": "14665e846b49381a27c4d618a5eb0a83010205b1"
 },
 "/producto/elevador-de-ruedas-hofmann/": {
 "date": "2026-12-12",
@@ -452,100 +452,100 @@
 "hash": "ac1a8ee09b7706c2c47e1f39ac3f4075739941e2"
 },
 "/producto/elevador-dos-columnas-4000-kg-piso-libre-unite-pl-4-0-2a/": {
-"date": "2026-12-13",
-"hash": "618ec97e50abcdd0f4061017a6599e28cbadecb2"
+"date": "2026-12-15",
+"hash": "cd79c51cd016d945dc73caceed560ddc920eda38"
 },
 "/producto/elevador-dos-columnas-4000-kg-travesano-al-piso-unite-pl-4-0-2d/": {
-"date": "2026-12-13",
-"hash": "64d1e431dacd7ed281ddc0453f69901ee1bf746d"
+"date": "2026-12-15",
+"hash": "0cb213523e06b18a702e29f6df7677979ad505b6"
 },
 "/producto/elevador-dos-columnas-4082-kg-direct-lift-dl9-by-rotary-lift/": {
-"date": "2026-12-12",
-"hash": "22e60319d283d40bef181d465f1fad4a1439d866"
+"date": "2026-12-15",
+"hash": "1532fa763ca68812b60fa3dbd26ff1ae16959066"
 },
 "/producto/elevador-dos-columnas-4535-kg-rotary-lift-spoa10/": {
-"date": "2026-12-12",
-"hash": "2ae93834862724cbac446f3cb2f1884ce9320369"
+"date": "2026-12-15",
+"hash": "a046f0b220a82631803d82ba21fba991fb4318d0"
 },
 "/producto/elevador-dos-columnas-4536-kg-rotary-lift-spoa10trio/": {
-"date": "2026-12-12",
-"hash": "e7335805323003ca2fc57d32ca1b0a0e8b8aa58c"
+"date": "2026-12-15",
+"hash": "3203d57689d2ad5e7c99b7b46f00b8b9573b6b1c"
 },
 "/producto/elevador-dos-columnas-5000-kg-trivium-pro-u-t50msd/": {
-"date": "2026-12-13",
-"hash": "1b498aef277793ad7d38b11812503878e9627b6b"
+"date": "2026-12-15",
+"hash": "b7ad9c213b9e8203c23b86a9a742407b669ad909"
 },
 "/producto/elevador-dos-columnas-5443-kg-forward-lift-f12-by-rotary-lift/": {
-"date": "2026-12-12",
-"hash": "62e4e06fbf07f30252ef6b5faf45fe3a84d63efa"
+"date": "2026-12-15",
+"hash": "3f05577a5874b149536d3d525a042fa077f37f26"
 },
 "/producto/elevador-dos-columnas-5500-kg-rotary-lift-spo55/": {
-"date": "2026-12-12",
-"hash": "6f1112a383a8ffb6ed5c95516256a27ba909163f"
+"date": "2026-12-15",
+"hash": "9fb73c784576b53fb652f7b6a0225b6ee3b7a7da"
 },
 "/producto/elevador-dos-columnas-6000-kg-vehiculos-electricos/": {
-"date": "2026-12-13",
-"hash": "f660d42e068764d9b3399576859ade97bd8d024e"
+"date": "2026-12-15",
+"hash": "f4499b2a3ef77e8a0a07cb3cef8429ed61681b43"
 },
 "/producto/elevador-dos-columnas-6500-kg-rotary-lift-spo65/": {
-"date": "2026-12-12",
-"hash": "5afb5393f66f2946b5afb1722cd97c6667532eb3"
+"date": "2026-12-15",
+"hash": "2146fbc0c31f003eb68703dd4fa8fbf784a068c1"
 },
 "/producto/elevador-dos-columnas-7250-kg-rotary-lift-spo16-cargo/": {
-"date": "2026-12-12",
-"hash": "7f43b887da3a70c48c5218f7a731a93ba0006649"
+"date": "2026-12-15",
+"hash": "0d119401c1097fd6b4180e8a9bd2be2bdcb0649c"
 },
 "/producto/elevador-dos-columnas-simetrico-4536-kg-challenger-lifts-vle10/": {
-"date": "2026-12-12",
-"hash": "49bb33541ff7900378e2e990402c05d5e61ef6b0"
+"date": "2026-12-15",
+"hash": "816e88112a9d579ee936416395f57a8f9f194f5d"
 },
 "/producto/elevador-para-moto-454-kg-mt07-trivium-pro/": {
-"date": "2026-12-13",
-"hash": "a5c705f6d5669d2d6a7846aaa704fc7f9c30a78b"
+"date": "2026-12-15",
+"hash": "4e5617b1c7ad380f224af29ad08e7549b7ef1d7a"
 },
 "/producto/elevador-tijera-3000-kg-pl-b30y/": {
-"date": "2026-12-13",
-"hash": "37edd1352fb9822aa6a6c5c9d5b9f6634a334112"
+"date": "2026-12-15",
+"hash": "e5c0f8607e7e816ee01ccda191ebba693a7a0c26"
 },
 "/producto/elevador-tijera-3000-kg-pl-e30/": {
-"date": "2026-12-13",
-"hash": "cf9bb254e9a94e51f481e47bd63e3ff86f9dce8f"
+"date": "2026-12-15",
+"hash": "4ee9591cf9e119645b663cda1ac18b4609540935"
 },
 "/producto/elevador-tijera-alineacion-4000-kg-forward-lift-nbs40a-48/": {
-"date": "2026-12-12",
-"hash": "bc7c580c20d2a7ff78c27707a50558289f5b8a98"
+"date": "2026-12-15",
+"hash": "d059c96f3741f9b0d7be795bbfa2e2d8d4a49ace"
 },
 "/producto/elevador-tijera-baja-altura-3175-kg-rotary-lift-vlxs7/": {
-"date": "2026-12-12",
-"hash": "13cee67f42bbbf146fecd1419eeafbbe07964ea2"
+"date": "2026-12-15",
+"hash": "75a73e8630b7e4b8cde7ea8a64a7506395999833"
 },
 "/producto/elevador-tijera-corto-3000-kg-dl-by-rotary-lift-dig30/": {
-"date": "2026-12-12",
-"hash": "4693fade2ec31bafe6e12f41ab02a025a47293e6"
+"date": "2026-12-15",
+"hash": "ebdb71b4d014c15c816f15abc4f25a0198a48773"
 },
 "/producto/elevador-tijera-corto-3200-kg-dl-by-rotary-lift-dsd32/": {
-"date": "2026-12-12",
-"hash": "5a5d823c8f59d5b7dcaf3900a5059e57ad9f1f39"
+"date": "2026-12-15",
+"hash": "a28ad78845c6b800110467f261be7b764b89ad3e"
 },
 "/producto/elevador-tijera-gomeria-4500-kg-pl-45h/": {
-"date": "2026-12-13",
-"hash": "e89450d719cfc3aa52539aec18328de189ae027b"
+"date": "2026-12-15",
+"hash": "f01d4c07ff5217d1ba26c1db4928551f55f538ea"
 },
 "/producto/elevador-tijera-largo-5500-kg-con-kit-de-alineacion/": {
-"date": "2026-12-13",
-"hash": "38b806a1e622b3d33cef54603256fc487e9c456a"
+"date": "2026-12-15",
+"hash": "8babd9b096b21931afed40db4e7a78528cf301a6"
 },
 "/producto/elevador-tijera-para-alineacion-4500-kg-rotary-lift-xa10/": {
-"date": "2026-12-12",
-"hash": "5f725a383070b5eabe09fd53807e5809c64eda97"
+"date": "2026-12-15",
+"hash": "2e1fffc504c3a48c31482b6098971d23b2b62f90"
 },
 "/producto/elevador-tijera-portatil-2722-kg-rotary-lift-pro-6mr/": {
-"date": "2026-12-12",
-"hash": "504658c24344a09e1d46016e5116b3c7c8a2b7fb"
+"date": "2026-12-15",
+"hash": "6e9520ac6abd5b871925623a50c012d391d586f4"
 },
 "/producto/elevador-tijera-portatil-3000-kg-pl-b30m/": {
-"date": "2026-12-13",
-"hash": "104c998220f6bc72457168fe4bc75425a0572f97"
+"date": "2026-12-15",
+"hash": "aeffc3c5aebc950b00a0f7191a86a59186f91fb1"
 },
 "/producto/espatula-para-despegar-contrapesos-adhesivos-en-llantas-de-aluminio-haweka/": {
 "date": "2026-12-12",
@@ -584,8 +584,8 @@
 "hash": "77be281b111feaf132088960fb80042999e82c4e"
 },
 "/producto/lift-para-balanceadoras-u-l01/": {
-"date": "2026-12-13",
-"hash": "fa4073b6d1364b3ad98538e48246dfd63ed07623"
+"date": "2026-12-15",
+"hash": "981fd1dfae8727623fbe4c2a27f782a2b9be9e65"
 },
 "/producto/llave-crique-neumatica-kuani-ki-1475-a/": {
 "date": "2026-12-12",
